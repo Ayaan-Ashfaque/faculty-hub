@@ -33,6 +33,15 @@ export function normalizeName(name) {
     .trim();
 }
 
+/** "D. Saravanan" and "Saravanan J" differ only by initial, and those initials make them two people. */
+export function initialsAgree(first, second) {
+  const initials = (name) => normalizeName(name).split(" ").filter((word) => word.length === 1);
+  const [a, b] = [initials(first), initials(second)];
+  if (a.length === 0 || b.length === 0) return true;
+  const [fewer, more] = a.length <= b.length ? [a, b] : [b, a];
+  return fewer.every((letter) => more.includes(letter));
+}
+
 /** Must match private.slugify in supabase/schema.sql. */
 export function slugify(text) {
   return String(text ?? "")

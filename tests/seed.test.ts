@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { assignSlugs, collegeEmail, mergePeople, normalizeName, parseCsv, slugify } from "../scripts/seed-lib.mjs";
+import { assignSlugs, collegeEmail, initialsAgree, mergePeople, normalizeName, parseCsv, slugify } from "../scripts/seed-lib.mjs";
 
 const contact = (name: string, email: string, phone = "") => ({
   name,
@@ -85,5 +85,19 @@ describe("two people with the same name", () => {
     const people = mergePeople([listed], [{ name: "Dr. Sample Person", summary: "Only summary" }]);
     expect(people).toHaveLength(1);
     expect(people[0].summary).toBe("Only summary");
+  });
+});
+
+describe("matching initials", () => {
+  it("keeps apart two people whose initials differ", () => {
+    expect(initialsAgree("Dr. D. Sample", "Dr. Sample J")).toBe(false);
+  });
+
+  it("accepts the same initial in a different place", () => {
+    expect(initialsAgree("Dr. S. Sample", "Dr. Sample S")).toBe(true);
+  });
+
+  it("accepts a name with no initial, because nothing disagrees", () => {
+    expect(initialsAgree("Dr. Sample", "Dr. Sample J")).toBe(true);
   });
 });

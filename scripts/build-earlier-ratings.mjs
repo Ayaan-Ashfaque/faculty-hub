@@ -10,7 +10,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { createClient } from "@supabase/supabase-js";
-import { normalizeName } from "./seed-lib.mjs";
+import { initialsAgree, normalizeName } from "./seed-lib.mjs";
 
 const ROOT = process.cwd();
 const RAW_FILE = path.join(ROOT, "data/faculty/raw-earlier-ratings.json");
@@ -56,10 +56,10 @@ const supabase = createClient(env.NEXT_PUBLIC_SUPABASE_URL, env.NEXT_PUBLIC_SUPA
 const { data: faculty, error } = await supabase.from("faculty").select("slug,name").limit(2000);
 if (error) throw new Error(error.message);
 
-const slugsByKey = new Map();
+const peopleByKey = new Map();
 for (const person of faculty) {
   const key = nameKey(person.name);
-  slugsByKey.set(key, [...(slugsByKey.get(key) ?? []), person.slug]);
+  peopleByKey.set(key, [...(peopleByKey.get(key) ?? []), person]);
 }
 
 const raw = JSON.parse(readFileSync(RAW_FILE, "utf8"));
@@ -73,10 +73,12 @@ const output = {};
 const skipped = [];
 for (const [key, entries] of rawByKey) {
   const name = entries[0].name;
-  const slugs = slugsByKey.get(key) ?? [];
+  const sameKey = peopleByKey.get(key) ?? [];
+  const slugs = sameKey.filter((person) => initialsAgree(name, person.name)).map((person) => person.slug);
   if (entries.length > 1) skipped.push({ name, reason: "listed more than once" });
+  else if (sameKey.length > 0 && slugs.length === 0) skipped.push({ name, reason: "initials differ" });
   else if (slugs.length === 0) skipped.push({ name, reason: "no matching faculty" });
-  else if (slugs.length > 1) skipped.push({ name, reason: "two faculty share this name" });
+  else if (sameKey.length > 1) skipped.push({ name, reason: "two faculty share this name" });
   else {
     const parsed = parseEntry(entries[0]);
     if (parsed) output[slugs[0]] = parsed;

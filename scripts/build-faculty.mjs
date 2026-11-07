@@ -7,7 +7,7 @@
  */
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
-import { collegeEmail, normalizeName, parseCsv } from "./seed-lib.mjs";
+import { collegeEmail, initialsAgree, normalizeName, parseCsv } from "./seed-lib.mjs";
 
 const ROOT = process.cwd();
 const DATA = path.join(ROOT, "data/faculty");
@@ -17,7 +17,7 @@ const readJson = (file) => JSON.parse(readFileSync(file, "utf8"));
 const firstOf = (value) => (value ? String(value).split("; ")[0].trim() || null : null);
 // The same person spelled differently on the website. Website spelling -> contact list spelling.
 const SAME_PERSON = { "Dr. Pradeep Kumar Kayshap": "Dr. Pradeep Kumar Kashyap" };
-// Every summary is written from the official bio, so they share one source link.
+// Summaries from the official bio share this link. A web-sourced one lists its own sources.
 const BIO_SOURCES = [{ label: "VIT Bhopal faculty page", url: "https://vitbhopal.ac.in/faculty/" }];
 // Names on a bio that differ from the roster. Each bio's own text confirms the match.
 const BIO_NAME = {
@@ -26,6 +26,9 @@ const BIO_NAME = {
   "Dr. Abdul Rehman": "Dr. Abdul Rahman",
   "Dr. AVR Mayuri": "Dr. A. V. R. Mayuri",
   "Dr. Pradeep Kumar Kayshap": "Dr. Pradeep Kumar Kashyap",
+  "Dr. S. Aanjan Kumar": "Dr. S. Aanjankumar",
+  "Dr. Arunkumar K": "Dr. Arun Kumar K",
+  "Dr Pankaj Kumar Jha": "Dr. Pankaj Jha",
 };
 const bioKey = (name) => tokenKey(BIO_NAME[name] ?? name);
 const ROLE_MAILBOX = /^(pc|dean|hod|chair|office|admin|info|fr|bh|lh|cw)[._]/i;
@@ -50,8 +53,19 @@ function tidyName(name) {
 
 const roster = readJson(path.join(DATA, "raw-roster.json"));
 const contacts = parseCsv(readFileSync(path.join(ROOT, "data/private/faculty-contacts.csv"), "utf8"));
-const contactByKey = new Map(contacts.map((contact) => [tokenKey(contact.name), contact]));
 const contactEmails = new Set(contacts.map((contact) => contact.email));
+const contactByEmail = new Map(contacts.map((contact) => [contact.email, contact]));
+const contactsByKey = new Map();
+for (const contact of contacts) {
+  const key = tokenKey(contact.name);
+  contactsByKey.set(key, [...(contactsByKey.get(key) ?? []), contact]);
+}
+
+/** The contact for a name, only when exactly one person could be meant. */
+function contactNamed(name) {
+  const matches = (contactsByKey.get(tokenKey(name)) ?? []).filter((contact) => initialsAgree(name, contact.name));
+  return matches.length === 1 ? matches[0] : undefined;
+}
 
 const emailUse = new Map();
 for (const person of roster) {
@@ -81,10 +95,14 @@ if (existsSync(SUMMARIES)) {
 }
 
 const faculty = [];
+const used = new Set();
 let skipped = 0;
 
 for (const person of roster) {
-  const contact = contactByKey.get(tokenKey(SAME_PERSON[person.name] ?? person.name));
+  const rosterEmails = String(person.email ?? "").split("; ").map((email) => email.trim().toLowerCase());
+  const contact =
+    rosterEmails.map((email) => contactByEmail.get(email)).find(Boolean) ??
+    contactNamed(SAME_PERSON[person.name] ?? person.name);
   const email = contact?.email ?? personalCollegeEmail(person);
   const official = /facult/i.test(String(person.source_url));
   if (!official && !contact && !contactEmails.has(email)) {
@@ -93,7 +111,13 @@ for (const person of roster) {
   }
 
   const key = tokenKey(SAME_PERSON[person.name] ?? person.name);
-  const summary = summaries.get(`${key}|${firstOf(person.designation)}`) ?? summaries.get(key);
+  const found =
+    summaries.get(`${key}|${firstOf(person.designation)}`) ??
+    summaries.get(key) ??
+    (contact ? summaries.get(tokenKey(contact.name)) : undefined);
+  const summary = found && initialsAgree(BIO_NAME[found.name] ?? found.name, person.name) ? found : undefined;
+  if (found && !summary) console.log(`Initials differ, summary not used: ${found.name} / ${person.name}`);
+  if (summary) used.add(summary);
   faculty.push({
     name: contact?.name ?? tidyName(person.name),
     designation: firstOf(person.designation),
@@ -101,16 +125,15 @@ for (const person of roster) {
     school: firstOf(person.school),
     email,
     summary: summary?.summary ?? null,
-    background: summary ? { ...summary.background, sources: BIO_SOURCES } : null,
+    background: summary ? { sources: BIO_SOURCES, ...summary.background } : null,
     background_status: summary ? "researched" : null,
   });
 }
 
 // A summary for someone only in the contact list joins them through their email.
-const placed = new Set(faculty.map((person) => tokenKey(person.name)));
-for (const [key, entry] of summaries) {
-  const contact = contactByKey.get(key);
-  if (placed.has(key) || key.includes("|")) continue;
+for (const entry of summaries.values()) {
+  if (used.has(entry)) continue;
+  const contact = contactNamed(BIO_NAME[entry.name] ?? entry.name);
   if (!contact) {
     console.log(`No faculty for summary: ${entry.name}`);
     continue;
@@ -122,7 +145,7 @@ for (const [key, entry] of summaries) {
     school: null,
     email: contact.email,
     summary: entry.summary,
-    background: { ...entry.background, sources: BIO_SOURCES },
+    background: { sources: BIO_SOURCES, ...entry.background },
     background_status: "researched",
   });
 }
