@@ -16,8 +16,8 @@ export function EarlierRatings({ rating }: { rating: EarlierRating }) {
         Earlier ratings
       </h2>
       <p className="mt-1 text-sm text-ink-3">
-        From another student site, before Faculty-hub. The number of students is not known, and
-        these scores are not part of this faculty&apos;s Faculty-hub rating.
+        From another student site, before Faculty-hub. The number of students is not known. Once
+        students rate this faculty here, their Faculty-hub score is shown instead.
       </p>
 
       <dl className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-5">

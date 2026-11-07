@@ -7,6 +7,7 @@
  * appear straight away.
  */
 import { cacheLife, cacheTag } from "next/cache";
+import { withEarlierRating } from "@/lib/earlier-ratings";
 import { isPreviewMode } from "@/lib/supabase/config";
 import type { FacultyListParams } from "@/lib/types";
 import { demoSource } from "./demo-source";
@@ -24,28 +25,30 @@ export async function listFaculty(params: FacultyListParams = {}) {
   "use cache";
   cacheLife("minutes");
   cacheTag(DATA_TAG);
-  return source.listFaculty(params);
+  const result = await source.listFaculty(params);
+  return { ...result, items: result.items.map(withEarlierRating) };
 }
 
 export async function getFacultyProfile(slug: string) {
   "use cache";
   cacheLife("minutes");
   cacheTag(DATA_TAG);
-  return source.getFacultyProfile(slug);
+  const profile = await source.getFacultyProfile(slug);
+  return profile && withEarlierRating(profile);
 }
 
 export async function getFacultyBySlugs(slugs: string[]) {
   "use cache";
   cacheLife("minutes");
   cacheTag(DATA_TAG);
-  return source.getFacultyBySlugs(slugs);
+  return (await source.getFacultyBySlugs(slugs)).map(withEarlierRating);
 }
 
 export async function suggestFaculty(query: string, limit = 8) {
   "use cache";
   cacheLife("minutes");
   cacheTag(DATA_TAG);
-  return source.suggestFaculty(query, limit);
+  return (await source.suggestFaculty(query, limit)).map(withEarlierRating);
 }
 
 export async function getDepartments() {

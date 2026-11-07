@@ -130,7 +130,7 @@ function ComparisonTable({ chosen }: { chosen: PlacedFaculty[] }) {
             </th>
             {chosen.map(({ faculty }) => (
               <td key={faculty.id} className={`${cell} text-ink tabular-nums`}>
-                {formatCount(faculty.ratingCount)}
+                {faculty.fromEarlier ? "Earlier rating" : formatCount(faculty.ratingCount)}
               </td>
             ))}
           </tr>

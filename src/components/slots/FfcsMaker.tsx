@@ -332,13 +332,14 @@ function clashMessage({ code, entry }: { code: string; entry: FfcsEntry }): stri
 function PickedFaculty({ faculty }: { faculty: FacultySuggestion }) {
   return (
     <p className="mt-2 flex flex-wrap items-center gap-2 text-sm text-ink-2">
-      {faculty.ratingCount > 0 ? (
+      {faculty.ratingCount > 0 || faculty.fromEarlier ? (
         <>
           <span className="inline-flex items-center gap-1 font-bold text-ink">
             <StarIcon width={14} height={14} className="text-accent-ink" />
             {formatRating(faculty.avgOverall)}
           </span>
           <BandChip band={faculty.classAverage} />
+          {faculty.fromEarlier && <span>Earlier rating</span>}
         </>
       ) : (
         <span>No ratings yet</span>

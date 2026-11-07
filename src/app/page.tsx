@@ -21,9 +21,6 @@ const RANKED_ROWS: Row[] = [
   { title: "Recently added", sort: "newest", seeAllHref: "/faculty?sort=newest" },
 ];
 
-// With no ratings all three ranked rows would show the same people in the same order.
-const UNRANKED_ROWS: Row[] = [{ title: "Faculty", sort: "name", seeAllHref: "/faculty" }];
-
 function DepartmentChips({ departments }: { departments: string[] }) {
   if (departments.length === 0) return null;
 
@@ -75,7 +72,7 @@ function FacultyRow({
 function RateFirstInvite() {
   return (
     <p className="mb-3 text-[15px] text-ink-2">
-      Nobody has rated a faculty yet. Pick someone who has taught you and be the first.
+      Had a class with one of these faculty? Add your own rating and help other students choose.
     </p>
   );
 }
@@ -97,7 +94,8 @@ function NoFacultyYet() {
 export default async function HomePage() {
   const [stats, departments] = await Promise.all([getSiteStats(), getDepartments()]);
   const hasRatings = stats.totalRatings > 0;
-  const rows = hasRatings ? RANKED_ROWS : UNRANKED_ROWS;
+  // "Most reviewed" needs ratings made here, so until then only "Top rated" has an order.
+  const rows = hasRatings ? RANKED_ROWS : RANKED_ROWS.slice(0, 1);
   const lists = await Promise.all(
     rows.map((row) => listFaculty({ sort: row.sort, pageSize: ROW_SIZE })),
   );

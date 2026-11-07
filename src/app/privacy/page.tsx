@@ -78,8 +78,9 @@ export default function PrivacyPage() {
           <h2 className="section-title">Earlier ratings</h2>
           <p>
             Some profiles show earlier ratings from another student site, used with its owner&apos;s
-            approval. They are labelled, were not collected through Faculty-hub sign-in, and are
-            kept out of Faculty-hub averages and rating counts.
+            approval. They are labelled and were not collected through Faculty-hub sign-in. They
+            count towards the home page total and the top rated order until students rate that
+            faculty here, and they are never mixed into Faculty-hub averages.
           </p>
         </section>
 

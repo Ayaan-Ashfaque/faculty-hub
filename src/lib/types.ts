@@ -20,6 +20,8 @@ export interface FacultySummary {
   /** Cumulative across CAT 1, CAT 2 and TEE. Never shown as a number. */
   classAverage: Band | null;
   createdAt: string;
+  /** Scores above come from an earlier rating, because nobody has rated them here yet. */
+  fromEarlier?: boolean;
 }
 
 export interface EducationEntry {

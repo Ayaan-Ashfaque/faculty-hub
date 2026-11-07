@@ -9,6 +9,7 @@ export interface FacultySuggestion {
   department: string;
   ratingCount: number;
   avgOverall: number | null;
+  fromEarlier?: boolean;
   classAverage: Band | null;
 }
 

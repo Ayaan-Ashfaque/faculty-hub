@@ -7,6 +7,7 @@ import { FacultyThumb } from "./FacultyThumb";
 
 export function FacultyCard({ faculty }: { faculty: FacultySummary }) {
   const rated = faculty.ratingCount > 0;
+  const hasScore = rated || faculty.fromEarlier;
 
   return (
     <article className="group min-w-0">
@@ -18,7 +19,7 @@ export function FacultyCard({ faculty }: { faculty: FacultySummary }) {
             </span>
           )}
           <span className="thumb-badge bottom-1.5 right-1.5">
-            {rated ? (
+            {hasScore ? (
               <>
                 <StarIcon width={12} height={12} className="text-accent" />
                 {formatRating(faculty.avgOverall)}
@@ -33,7 +34,7 @@ export function FacultyCard({ faculty }: { faculty: FacultySummary }) {
         </h3>
       </Link>
       <p className="truncate text-[13px] text-ink-3">{faculty.department}</p>
-      <p className="text-[13px] text-ink-3">{rated ? ratingsLabel(faculty.ratingCount) : "No ratings yet"}</p>
+      <p className="text-[13px] text-ink-3">{rated ? ratingsLabel(faculty.ratingCount) : faculty.fromEarlier ? "Earlier rating" : "No ratings yet"}</p>
     </article>
   );
 }

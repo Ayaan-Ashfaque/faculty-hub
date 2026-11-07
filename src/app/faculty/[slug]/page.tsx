@@ -54,7 +54,7 @@ function Stars({ value }: { value: number }) {
   );
 }
 
-function OverallScore({ value, count }: { value: number | null; count: number }) {
+function OverallScore({ value, label }: { value: number | null; label: string }) {
   if (value === null) {
     return <p className="mt-3 text-lg font-bold text-ink-2">Not rated yet</p>;
   }
@@ -67,7 +67,7 @@ function OverallScore({ value, count }: { value: number | null; count: number })
       </p>
       <div>
         <Stars value={value} />
-        <p className="text-sm text-ink-3">{ratingsLabel(count)}</p>
+        <p className="text-sm text-ink-3">{label}</p>
       </div>
     </div>
   );
@@ -84,7 +84,10 @@ function ProfileHeader({ faculty }: { faculty: FacultyProfile }) {
         {faculty.designation && <p className="mt-1 font-bold text-ink-2">{faculty.designation}</p>}
         <p className="text-sm text-ink-3">{faculty.department}</p>
 
-        <OverallScore value={faculty.avgOverall} count={faculty.ratingCount} />
+        <OverallScore
+          value={faculty.avgOverall}
+          label={faculty.fromEarlier ? "Earlier rating" : ratingsLabel(faculty.ratingCount)}
+        />
 
         <div className="mt-4 flex flex-wrap gap-2">
           <Link href={`/faculty/${faculty.slug}/rate`} className="btn btn-primary">
@@ -120,7 +123,9 @@ function RatingsPanel({ faculty }: { faculty: FacultyProfile }) {
         </div>
       ) : (
         <>
-          <p className="mt-2 font-bold text-ink">No ratings yet</p>
+          <p className="mt-2 font-bold text-ink">
+            {faculty.fromEarlier ? "No ratings on Faculty-hub yet" : "No ratings yet"}
+          </p>
           <p className="mt-1 text-sm text-ink-2">
             Had a class with this faculty? Be the first to rate them and help other students choose.
           </p>

@@ -9,13 +9,14 @@ export async function GET(request: NextRequest) {
   try {
     const matches = await suggestFaculty(query, 8);
     return Response.json(
-      matches.map(({ slug, name, department, ratingCount, avgOverall, classAverage }) => ({
+      matches.map(({ slug, name, department, ratingCount, avgOverall, classAverage, fromEarlier }) => ({
         slug,
         name,
         department,
         ratingCount,
         avgOverall,
         classAverage,
+        fromEarlier,
       })),
     );
   } catch {
