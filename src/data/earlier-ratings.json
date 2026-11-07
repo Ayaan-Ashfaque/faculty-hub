@@ -35,15 +35,6 @@
     "classAverage": "medium",
     "remark": "Moderately Recommended"
   },
-  "abhinav-kumar": {
-    "teaching": 4,
-    "evaluation": 4,
-    "behaviour": 4,
-    "internals": 4,
-    "overall": 4,
-    "classAverage": "high",
-    "remark": "Highly Recommended"
-  },
   "abhishek-kumar-shukla": {
     "teaching": 4,
     "evaluation": 4.75,
@@ -348,15 +339,6 @@
     "internals": 3,
     "overall": 4,
     "classAverage": "low",
-    "remark": "Moderately Recommended"
-  },
-  "bhumika-choksi": {
-    "teaching": 3,
-    "evaluation": 2,
-    "behaviour": 3,
-    "internals": 4,
-    "overall": 3,
-    "classAverage": "medium",
     "remark": "Moderately Recommended"
   },
   "bhupendra-panchal": {
@@ -890,6 +872,15 @@
     "classAverage": "high",
     "remark": "Highly Recommended"
   },
+  "pavan-kumar": {
+    "teaching": 4,
+    "evaluation": 3,
+    "behaviour": 3,
+    "internals": 3,
+    "overall": 3.25,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
   "pavithra-r": {
     "teaching": 1.5,
     "evaluation": 3,
@@ -1016,6 +1007,15 @@
     "classAverage": "high",
     "remark": "Highly Recommended"
   },
+  "rajdeep-singh-payal": {
+    "teaching": 3,
+    "evaluation": 2,
+    "behaviour": 4,
+    "internals": 2,
+    "overall": 2.75,
+    "classAverage": "low",
+    "remark": "Might not suit everyone"
+  },
   "rajeev-saxena": {
     "teaching": 5,
     "evaluation": 3.65,
@@ -1096,6 +1096,15 @@
     "overall": 4.2,
     "classAverage": "medium",
     "remark": "Highly Recommended"
+  },
+  "rohit-sharma": {
+    "teaching": 4,
+    "evaluation": 3,
+    "behaviour": 4,
+    "internals": 3,
+    "overall": 3.5,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
   },
   "rudra-kalyan-nayak": {
     "teaching": 4.25,

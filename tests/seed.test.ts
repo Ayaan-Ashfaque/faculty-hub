@@ -67,3 +67,23 @@ describe("merging people", () => {
     expect(people.map((person: { slug: string }) => person.slug)).toEqual(["demo-twin", "demo-twin-2"]);
   });
 });
+
+describe("two people with the same name", () => {
+  it("stay as two profiles, each with their own background", () => {
+    const people = assignSlugs(
+      mergePeople([], [
+        { name: "Dr. Sample Person", department: "Physics", summary: "First summary" },
+        { name: "Dr. Sample Person", department: "Physics", summary: "Second summary" },
+      ]),
+    );
+    expect(people.map((person: { slug: string }) => person.slug)).toEqual(["sample-person", "sample-person-2"]);
+    expect(people.map((person: { summary: string }) => person.summary)).toEqual(["First summary", "Second summary"]);
+  });
+
+  it("still joins a contact to their single research entry", () => {
+    const listed = contact("Dr. Sample Person", "sample@vitbhopal.ac.in");
+    const people = mergePeople([listed], [{ name: "Dr. Sample Person", summary: "Only summary" }]);
+    expect(people).toHaveLength(1);
+    expect(people[0].summary).toBe("Only summary");
+  });
+});

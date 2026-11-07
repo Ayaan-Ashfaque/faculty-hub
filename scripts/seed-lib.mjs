@@ -93,6 +93,7 @@ export function mergePeople(contacts, researched = []) {
   const people = [];
   const byEmail = new Map();
   const byName = new Map();
+  const claimed = new Set();
 
   const remember = (person) => {
     if (person.email) byEmail.set(person.email, person);
@@ -122,9 +123,13 @@ export function mergePeople(contacts, researched = []) {
 
   for (const entry of researched) {
     const email = collegeEmail(entry.email);
-    const match = (email && byEmail.get(email)) ?? byName.get(normalizeName(entry.name));
+    const byEmailMatch = email ? byEmail.get(email) : undefined;
+    const byNameMatch = byName.get(normalizeName(entry.name));
+    // A second person with the same name and no shared email is someone else.
+    const match = byEmailMatch ?? (claimed.has(byNameMatch) ? undefined : byNameMatch);
 
     if (match) {
+      claimed.add(match);
       // The contact list is newer for names and departments, so only fill the gaps.
       match.designation ??= entry.designation ?? null;
       match.email ??= email;
@@ -148,6 +153,7 @@ export function mergePeople(contacts, researched = []) {
       backgroundStatus: entry.background_status ?? null,
     };
     people.push(person);
+    claimed.add(person);
     remember(person);
   }
 

@@ -21,7 +21,7 @@ const PATTERN =
   /Teaching:\s*([\d.]+),\s*Evaluation:\s*([\d.]+),\s*Behaviour:\s*([\d.]+),\s*Internals:\s*([\d.]+),\s*Class Average\s*:\s*([^,]*),\s*Final Remark:\s*(.*)$/i;
 const BANDS = { high: "high", medium: "medium", low: "low" };
 
-const nameKey = (name) => normalizeName(String(name).replace(/^s*(dr|prof).(?=S)/i, "")).split(" ").filter((word) => word.length > 1).sort().join(" ");
+const nameKey = (name) => normalizeName(String(name).replace(/^\s*(dr|prof)\.(?=\S)/i, "")).split(" ").filter((word) => word.length > 1).sort().join(" ");
 const validScore = (value) => Number.isFinite(value) && value >= 1 && value <= 5;
 
 function readEnv() {

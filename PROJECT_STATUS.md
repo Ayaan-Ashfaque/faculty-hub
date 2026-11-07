@@ -4,7 +4,7 @@
 > This file is the single source of truth. Everything needed to pick the work back up is here.
 > Claude: read this whole file first, then do the task under **▶ NEXT ACTION**. Update this file after every finished feature.
 
-**Last updated:** 2026-11-07 — Live at https://facultyhub-vitb.vercel.app. Sign-in works. Earlier ratings from faculty-rating.vercel.app (156 matched, owner approval as reported by Ayaan) now stand in on cards, profile headers, Compare, FFCS and Top rated until a faculty gets real ratings; always tagged "Earlier rating", per-faculty counts stay real, never mixed into averages. Rebuild with `node scripts/build-earlier-ratings.mjs` then `node scripts/apply-earlier-rank.mjs`. Second site not imported: needs an export from its owner. Part 8 checks pending. Backgrounds not written yet.
+**Last updated:** 2026-11-07 — Live at https://facultyhub-vitb.vercel.app. Sign-in works. Faculty backgrounds written from official bios and loaded: 228 of 329 faculty. Earlier ratings: 157 matched, tagged "Earlier rating". Rebuild with `node scripts/build-earlier-ratings.mjs` then `node scripts/apply-earlier-rank.mjs`. Second site not imported: needs an export from its owner. Part 8 checks pending. 101 faculty still have no background; 12 have no department.
 
 ---
 
@@ -12,7 +12,7 @@
 
 1. Continue `DEPLOYMENT_GUIDE.md` from Part 8. Code is pushed; git identity is set for this repo.
 3. After launch, work through the checks in Part 8 of the guide. These cover what could not be tested locally.
-4. Write faculty summaries in batches (see **Faculty backgrounds**), then run `node scripts/build-faculty.mjs` and `npm run seed`. This needs no redeploy.
+4. Search the web for the 101 faculty with no bio (see **Faculty backgrounds**), then rerun the build and seed steps listed there.
 
 The Workflow tool was unavailable in the last session, and the Agent tool needs the user to ask for it, so work was done directly.
 
@@ -91,6 +91,8 @@ Nothing right now. Decisions made on 2026-11-07:
 - Green rows 109 to 111 in the PDF mean nothing, so those people stay.
 
 ## Faculty backgrounds
+
+Done: all official bios are summarised in `data/faculty/summaries/01-04.json` (228 attached). Three bios have no roster entry, so they stay in the worklist: S. Aanjan Kumar, Arunkumar K, Pankaj Kumar Jha. A summary may carry a `designation` to tell apart two people with one name (both Dr. Abhinav Kumars). Still to do: web search for the 101 faculty with no bio. After a change run `node scripts/build-faculty.mjs`, `npm run seed`, `node scripts/build-earlier-ratings.mjs`, `node scripts/apply-earlier-rank.mjs`.
 
 `data/faculty/raw-worklist.json` lists bios waiting for a summary (231, about 247,000 characters). Write each batch to `data/faculty/summaries/NN.json` as an array of `{ "name", "summary", "background": { "education": [{ "degree", "field", "institution", "year" }], "experience": [{ "role", "organisation", "period" }], "researchAreas": [], "highlights": [], "sources": [{ "label": "VIT Bhopal faculty page", "url": "https://vitbhopal.ac.in/faculty/" }] } }`. Summaries are 2 or 3 plain sentences with no jargon. Use only facts in the bio, in your own words. Leave out personal email addresses and phone numbers. Never guess. `scripts/build-faculty.mjs` merges these and shrinks the worklist. The faculty list is 328 people, with 260 from official pages, 92 of which match the 161 contacts.
 

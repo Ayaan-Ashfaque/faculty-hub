@@ -36,3 +36,19 @@ for (const [slug, rating] of Object.entries(earlier)) {
   updated += data.length;
 }
 console.log(`Top rated order updated for ${updated} of ${Object.keys(earlier).length} faculty`);
+
+// A faculty who no longer has an earlier rating, and no real ones, has no place in the order.
+const { data: ranked, error: rankedError } = await supabase
+  .from("faculty")
+  .select("slug")
+  .eq("rating_count", 0)
+  .not("rank_score", "is", null)
+  .limit(5000);
+if (rankedError) throw new Error(`Read failed: ${rankedError.message}`);
+
+const stale = ranked.map((row) => row.slug).filter((slug) => !Object.hasOwn(earlier, slug));
+if (stale.length > 0) {
+  const { error: clearError } = await supabase.from("faculty").update({ rank_score: null }).in("slug", stale);
+  if (clearError) throw new Error(`Clear failed: ${clearError.message}`);
+}
+console.log(`Cleared ${stale.length} old rank values`);
