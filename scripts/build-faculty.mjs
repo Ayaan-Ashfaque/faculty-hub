@@ -89,10 +89,15 @@ if (existsSync(SUMMARIES)) {
     for (const entry of readJson(path.join(SUMMARIES, file))) {
       const key = bioKey(entry.name);
       summarised.add(key);
-      summaries.set(entry.designation ? `${key}|${entry.designation}` : key, entry);
+      const slot = entry.designation ? `${key}|${entry.designation}` : key;
+      summaries.set(slot, [...(summaries.get(slot) ?? []), entry]);
     }
   }
 }
+
+/** Two people can share a key, so a summary must also agree on initials. */
+const summaryFor = (slot, name) =>
+  (summaries.get(slot) ?? []).find((entry) => initialsAgree(BIO_NAME[entry.name] ?? entry.name, name));
 
 const faculty = [];
 const used = new Set();
@@ -111,12 +116,10 @@ for (const person of roster) {
   }
 
   const key = tokenKey(SAME_PERSON[person.name] ?? person.name);
-  const found =
-    summaries.get(`${key}|${firstOf(person.designation)}`) ??
-    summaries.get(key) ??
-    (contact ? summaries.get(tokenKey(contact.name)) : undefined);
-  const summary = found && initialsAgree(BIO_NAME[found.name] ?? found.name, person.name) ? found : undefined;
-  if (found && !summary) console.log(`Initials differ, summary not used: ${found.name} / ${person.name}`);
+  const summary =
+    summaryFor(`${key}|${firstOf(person.designation)}`, person.name) ??
+    summaryFor(key, person.name) ??
+    (contact ? summaryFor(tokenKey(contact.name), contact.name) : undefined);
   if (summary) used.add(summary);
   faculty.push({
     name: contact?.name ?? tidyName(person.name),
@@ -131,7 +134,7 @@ for (const person of roster) {
 }
 
 // A summary for someone only in the contact list joins them through their email.
-for (const entry of summaries.values()) {
+for (const entry of [...summaries.values()].flat()) {
   if (used.has(entry)) continue;
   const contact = contactNamed(BIO_NAME[entry.name] ?? entry.name);
   if (!contact) {

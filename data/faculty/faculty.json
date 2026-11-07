@@ -1830,9 +1830,37 @@
     "department": "Mathematics",
     "school": "School of Advanced Sciences and Languages (SASL)",
     "email": "reena.jain@vitbhopal.ac.in",
-    "summary": null,
-    "background": null,
-    "background_status": null
+    "summary": "Mathematics teacher in the School of Advanced Sciences and Languages, with a PhD from Barkatullah University, Bhopal. Has organised conferences at VIT Bhopal and teaches Applied Numerical Methods.",
+    "background": {
+      "sources": [
+        {
+          "label": "VIT Bhopal research directory",
+          "url": "https://vitbhopal.irins.org/profile/343745"
+        },
+        {
+          "label": "ISTAM-2025 committee",
+          "url": "https://vitbhopal.ac.in/istam-committee-2025/"
+        }
+      ],
+      "education": [
+        {
+          "degree": "PhD",
+          "institution": "Barkatullah University, Bhopal",
+          "year": "2013"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Mathematics Division, School of Advanced Sciences and Languages",
+          "organisation": "VIT Bhopal University"
+        }
+      ],
+      "highlights": [
+        "26 publications",
+        "Convener of the ISTAM-2025 conference"
+      ]
+    },
+    "background_status": "researched"
   },
   {
     "name": "Dr. Vinod Kumar Jatav",
@@ -5454,9 +5482,39 @@
     "department": "Artificial Intelligence and Machine Learning",
     "school": "School of Computing Science Engineering and Artificial Intelligence (SCAI)",
     "email": "pon.harshavardhanan@vitbhopal.ac.in",
-    "summary": null,
-    "background": null,
-    "background_status": null
+    "summary": "Dean of the School of Computing Science, Engineering and Artificial Intelligence, who has also led the Data Science division. Researches distributed systems, cloud computing, machine learning and data science.",
+    "background": {
+      "sources": [
+        {
+          "label": "VIT Bhopal research directory",
+          "url": "https://vitbhopal.irins.org/profile/343748"
+        },
+        {
+          "label": "ICDCC-2024 committee",
+          "url": "https://vitbhopal.ac.in/icdcc2024/committee.html"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Dean, School of Computing Science, Engineering and Artificial Intelligence",
+          "organisation": "VIT Bhopal University"
+        },
+        {
+          "role": "Division Head, Data Science",
+          "organisation": "VIT Bhopal University"
+        }
+      ],
+      "researchAreas": [
+        "Distributed systems",
+        "Cloud computing",
+        "Machine learning",
+        "Data science"
+      ],
+      "highlights": [
+        "15 journal articles and 5 book chapters"
+      ]
+    },
+    "background_status": "researched"
   },
   {
     "name": "Dr. Venkat Prasad Padhy",
@@ -9943,9 +10001,30 @@
     "department": "Unspecified",
     "school": null,
     "email": "mahendran.b@vitbhopal.ac.in",
-    "summary": null,
-    "background": null,
-    "background_status": null
+    "summary": "Associate Professor in the School of Biosciences at VIT Bhopal since 2021, specialising in cancer research. Has published around 40 journal articles, including work on precision medicine and cancer survival.",
+    "background": {
+      "sources": [
+        {
+          "label": "VIT Bhopal research directory",
+          "url": "https://vitbhopal.irins.org/profile/343779"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Associate Professor, School of Biosciences, Engineering and Technology",
+          "organisation": "VIT Bhopal University",
+          "period": "2021 to present"
+        }
+      ],
+      "researchAreas": [
+        "Oncology",
+        "Precision medicine"
+      ],
+      "highlights": [
+        "Around 40 journal articles"
+      ]
+    },
+    "background_status": "researched"
   },
   {
     "name": "Dr. Subhash Chandra Patel",
@@ -9953,9 +10032,42 @@
     "department": "Unspecified",
     "school": null,
     "email": "subhash.patel@vitbhopal.ac.in",
-    "summary": null,
-    "background": null,
-    "background_status": null
+    "summary": "Assistant Professor with a PhD from IIT (BHU) Varanasi and an M.Tech in information security. Researches cloud and information security, connected devices and software engineering.",
+    "background": {
+      "sources": [
+        {
+          "label": "VIT Bhopal faculty page",
+          "url": "https://vitbhopal.ac.in/m-tech-cyber-faculty/"
+        }
+      ],
+      "education": [
+        {
+          "degree": "PhD",
+          "field": "Computer Science and Engineering",
+          "institution": "IIT (BHU) Varanasi",
+          "year": "2018"
+        },
+        {
+          "degree": "M.Tech",
+          "field": "Information Security",
+          "institution": "Guru Gobind Singh Indraprastha University",
+          "year": "2010"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Assistant Professor",
+          "organisation": "VIT Bhopal University"
+        }
+      ],
+      "researchAreas": [
+        "Cloud computing security",
+        "Information security",
+        "Internet of Things",
+        "Software engineering"
+      ]
+    },
+    "background_status": "researched"
   },
   {
     "name": "Dr. Chandrama Swain",
@@ -10276,9 +10388,33 @@
     "department": "Unspecified",
     "school": null,
     "email": "swagatkumarsamantaray@vitbhopal.ac.in",
-    "summary": null,
-    "background": null,
-    "background_status": null
+    "summary": "Senior Assistant Professor and Programme Chair, specialising in embedded systems. Earned a PhD from AcSIR in 2019, with research done at CSIR-CSIO in Chandigarh.",
+    "background": {
+      "sources": [
+        {
+          "label": "VIT Bhopal faculty page",
+          "url": "https://vitbhopal.ac.in/?p=31625"
+        }
+      ],
+      "education": [
+        {
+          "degree": "PhD",
+          "field": "Embedded systems",
+          "institution": "AcSIR, at CSIR-CSIO Chandigarh",
+          "year": "2019"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Senior Assistant Professor and Programme Chair",
+          "organisation": "VIT Bhopal University"
+        }
+      ],
+      "researchAreas": [
+        "Embedded systems"
+      ]
+    },
+    "background_status": "researched"
   },
   {
     "name": "Dr. Md. Tauseef Qamar",
@@ -10383,9 +10519,36 @@
     "department": "Unspecified",
     "school": null,
     "email": "sayed.zeeshan@vitbhopal.ac.in",
-    "summary": null,
-    "background": null,
-    "background_status": null
+    "summary": "Assistant Professor who joined the School of Advanced Sciences and Languages in 2021, with a PhD from IIT (ISM) Dhanbad. Studies how to analyse data that changes across place and time.",
+    "background": {
+      "sources": [
+        {
+          "label": "VIT Bhopal research directory",
+          "url": "https://vitbhopal.irins.org/profile/343850"
+        }
+      ],
+      "education": [
+        {
+          "degree": "PhD",
+          "institution": "IIT (ISM) Dhanbad",
+          "year": "2019"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Assistant Professor, School of Advanced Sciences and Languages",
+          "organisation": "VIT Bhopal University",
+          "period": "2021 to present"
+        }
+      ],
+      "researchAreas": [
+        "Spatial and temporal data analysis"
+      ],
+      "highlights": [
+        "About 10 publications"
+      ]
+    },
+    "background_status": "researched"
   },
   {
     "name": "Dr. Shweta Mukherjee",
@@ -10533,6 +10696,461 @@
       ],
       "highlights": [
         "Author of two books"
+      ]
+    },
+    "background_status": "researched"
+  },
+  {
+    "name": "Dr. G L Balaji",
+    "designation": null,
+    "department": "Unspecified",
+    "school": null,
+    "email": "balaji.gl@vitbhopal.ac.in",
+    "summary": "Assistant Professor in the School of Advanced Sciences and Languages who specialises in synthetic organic chemistry. Has 22 publications.",
+    "background": {
+      "sources": [
+        {
+          "label": "VIT Bhopal research directory",
+          "url": "https://vitbhopal.irins.org/profile/343853"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Assistant Professor, School of Advanced Sciences and Languages",
+          "organisation": "VIT Bhopal University"
+        }
+      ],
+      "researchAreas": [
+        "Synthetic organic chemistry"
+      ],
+      "highlights": [
+        "22 publications"
+      ]
+    },
+    "background_status": "researched"
+  },
+  {
+    "name": "Dr. Neetu Kalra",
+    "designation": null,
+    "department": "Unspecified",
+    "school": null,
+    "email": "neetu.karla@vitbhopal.ac.in",
+    "summary": "Assistant Professor who did postdoctoral training at the National Cancer Institute in the USA. Studies new drug treatments for rare cancers, and has also worked in industry on a breast cancer diagnostic kit.",
+    "background": {
+      "sources": [
+        {
+          "label": "VIT Bhopal faculty page",
+          "url": "https://vitbhopal.ac.in/?p=3360"
+        },
+        {
+          "label": "VIT Bhopal research directory",
+          "url": "https://vitbhopal.irins.org/profile/343781"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Postdoctoral training",
+          "institution": "National Cancer Institute, NIH, USA"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Assistant Professor",
+          "organisation": "VIT Bhopal University"
+        },
+        {
+          "role": "Visiting Faculty",
+          "organisation": "IISER Bhopal"
+        }
+      ],
+      "researchAreas": [
+        "Preclinical drug studies",
+        "Rare cancers"
+      ]
+    },
+    "background_status": "researched"
+  },
+  {
+    "name": "Dr. Hemlata Gangwar",
+    "designation": null,
+    "department": "Unspecified",
+    "school": null,
+    "email": "hemlata.gangwar@vitbhopal.ac.in",
+    "summary": "Assistant Professor at VIT Business School with a PhD from NITIE Mumbai. Has published 7 journal articles and 2 book chapters.",
+    "background": {
+      "sources": [
+        {
+          "label": "VIT Bhopal research directory",
+          "url": "https://vitbhopal.irins.org/profile/343837"
+        }
+      ],
+      "education": [
+        {
+          "degree": "PhD",
+          "institution": "NITIE Mumbai"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Assistant Professor, VIT Business School",
+          "organisation": "VIT Bhopal University"
+        }
+      ]
+    },
+    "background_status": "researched"
+  },
+  {
+    "name": "Dr. Amudhavel J",
+    "designation": null,
+    "department": "Unspecified",
+    "school": null,
+    "email": "amudhavel.j@vitbhopal.ac.in",
+    "summary": "Computer scientist with a PhD from Pondicherry University and about 109 publications, including work on big data databases. Works on computer science and artificial intelligence in the School of Computing Science and Engineering.",
+    "background": {
+      "sources": [
+        {
+          "label": "VIT Bhopal research directory",
+          "url": "https://vitbhopal.irins.org/profile/216077"
+        }
+      ],
+      "education": [
+        {
+          "degree": "PhD",
+          "institution": "Pondicherry University",
+          "year": "2015"
+        }
+      ],
+      "experience": [
+        {
+          "role": "School of Computing Science and Engineering",
+          "organisation": "VIT Bhopal University"
+        }
+      ],
+      "researchAreas": [
+        "Computer science",
+        "Artificial intelligence",
+        "Big data"
+      ],
+      "highlights": [
+        "About 109 publications"
+      ]
+    },
+    "background_status": "researched"
+  },
+  {
+    "name": "Dr. H Azath",
+    "designation": null,
+    "department": "Unspecified",
+    "school": null,
+    "email": "azath.h@vitbhopal.ac.in",
+    "summary": "Associate Professor in computing and programme chair for the Integrated M.Tech in Cyber Security and Digital Forensics. Has also served as Director of Student Welfare and convened the ICDCC-2024 conference.",
+    "background": {
+      "sources": [
+        {
+          "label": "ICDCC-2024 committee",
+          "url": "https://vitbhopal.ac.in/icdcc2024/committee.html"
+        },
+        {
+          "label": "VIT Bhopal student clubs",
+          "url": "https://vitbhopal.ac.in/dsw-technical-clubs/"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Associate Professor",
+          "organisation": "VIT Bhopal University"
+        },
+        {
+          "role": "Director of Student Welfare",
+          "organisation": "VIT Bhopal University"
+        }
+      ],
+      "researchAreas": [
+        "Cyber security"
+      ]
+    },
+    "background_status": "researched"
+  },
+  {
+    "name": "Dr. M. Maragatharajan",
+    "designation": null,
+    "department": "Unspecified",
+    "school": null,
+    "email": "maragatharajan@vitbhopal.ac.in",
+    "summary": "Assistant Professor who joined the School of Computing Science and Engineering in 2021. Earned a PhD on mobile ad hoc networks, and now works on machine learning.",
+    "background": {
+      "sources": [
+        {
+          "label": "VIT Bhopal research directory",
+          "url": "https://vitbhopal.irins.org/profile/343772"
+        }
+      ],
+      "education": [
+        {
+          "degree": "PhD",
+          "field": "Mobile ad hoc networks",
+          "institution": "Kalasalingam Academy of Research and Education",
+          "year": "2019"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Assistant Professor",
+          "organisation": "VIT Bhopal University",
+          "period": "2021 to present"
+        }
+      ],
+      "researchAreas": [
+        "Mobile ad hoc networks",
+        "Machine learning"
+      ],
+      "highlights": [
+        "4 journal articles and 7 conference papers"
+      ]
+    },
+    "background_status": "researched"
+  },
+  {
+    "name": "Dr. Debashis Adhikari",
+    "designation": null,
+    "department": "Unspecified",
+    "school": null,
+    "email": "debashis@vitbhopal.ac.in",
+    "summary": "Senior academic leader at VIT Bhopal who has served as Dean of the School of Electrical and Electronics Engineering and as Registrar in charge.",
+    "background": {
+      "sources": [
+        {
+          "label": "Electro-VLSI 2023",
+          "url": "https://vitbhopal.ac.in/event/electro-vlsi-2023/"
+        },
+        {
+          "label": "Anti-ragging committee",
+          "url": "https://vitbhopal.ac.in/antiragging-committee/"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Dean, School of Electrical and Electronics Engineering",
+          "organisation": "VIT Bhopal University"
+        },
+        {
+          "role": "Registrar (in charge)",
+          "organisation": "VIT Bhopal University"
+        }
+      ]
+    },
+    "background_status": "researched"
+  },
+  {
+    "name": "Dr. Shishir Kumar Shandilya",
+    "designation": null,
+    "department": "Unspecified",
+    "school": null,
+    "email": "shishirkumar.s@vitbhopal.ac.in",
+    "summary": "Cyber security specialist who has served as Deputy Director of SECURE, the university's Centre of Excellence in Cyber Security, and as Division Head of Cyber Security and Digital Forensics. Co-wrote the 2024 book Digital Resilience.",
+    "background": {
+      "sources": [
+        {
+          "label": "VIT Bhopal team page",
+          "url": "https://vitbhopal.ac.in/team/dr-shishir-k-shandilya/"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Deputy Director, SECURE, and Division Head, Cyber Security and Digital Forensics",
+          "organisation": "VIT Bhopal University"
+        }
+      ],
+      "researchAreas": [
+        "Cyber security",
+        "Data science"
+      ],
+      "highlights": [
+        "Co-author of Digital Resilience (2024)"
+      ]
+    },
+    "background_status": "researched"
+  },
+  {
+    "name": "Dr. Manas Kumar Mishra",
+    "designation": null,
+    "department": "Unspecified",
+    "school": null,
+    "email": "manaskumar.mishra@vitbhopal.ac.in",
+    "summary": "Has served as Professor and Dean of the School of Computing Science and Engineering, and co-chaired the CyVIT 2020 cyber security conclave. Has taught Digital Evidence Management.",
+    "background": {
+      "sources": [
+        {
+          "label": "CyVIT 2020",
+          "url": "https://vitbhopal.ac.in/2020/07/04/annual-cyber-security-conclave-cyvit-2020-organized-by-vit-bhopal-goes-online/"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Professor and Dean, School of Computing Science and Engineering",
+          "organisation": "VIT Bhopal University"
+        }
+      ],
+      "researchAreas": [
+        "Cyber security"
+      ]
+    },
+    "background_status": "researched"
+  },
+  {
+    "name": "Dr. Atul Aman",
+    "designation": null,
+    "department": "Unspecified",
+    "school": null,
+    "email": "atul.aman@vitbhopal.ac.in",
+    "summary": "Assistant Professor of English in the School of Advanced Sciences and Languages. Works in linguistics, English language teaching and English literature.",
+    "background": {
+      "sources": [
+        {
+          "label": "VIT Bhopal research directory",
+          "url": "https://vitbhopal.irins.org/faculty/index/School+of+Advanced+Sciences+and+Languages"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Assistant Professor of English",
+          "organisation": "VIT Bhopal University"
+        }
+      ],
+      "researchAreas": [
+        "Linguistics",
+        "English language teaching",
+        "English literature"
+      ]
+    },
+    "background_status": "researched"
+  },
+  {
+    "name": "Mr. Anand Motwani",
+    "designation": null,
+    "department": "Unspecified",
+    "school": null,
+    "email": "anand.motwani@vitbhopal.ac.in",
+    "summary": "Joined the School of Computing Science and Engineering in May 2019, after teaching at the Central University of Jharkhand. Works on data analysis and machine learning on cloud platforms, and has written a book with Pearson Education.",
+    "background": {
+      "sources": [
+        {
+          "label": "VIT Bhopal research directory",
+          "url": "https://vitbhopal.irins.org/profile/343828"
+        }
+      ],
+      "education": [
+        {
+          "degree": "PhD",
+          "institution": "RGPV Bhopal",
+          "year": "2022"
+        }
+      ],
+      "experience": [
+        {
+          "role": "School of Computing Science and Engineering",
+          "organisation": "VIT Bhopal University",
+          "period": "From May 2019"
+        },
+        {
+          "role": "Assistant Professor",
+          "organisation": "Central University of Jharkhand"
+        }
+      ],
+      "researchAreas": [
+        "Data analytics",
+        "Machine learning on cloud platforms"
+      ]
+    },
+    "background_status": "researched"
+  },
+  {
+    "name": "Dr. Shweta Saxena",
+    "designation": null,
+    "department": "Unspecified",
+    "school": null,
+    "email": "shweta.saxena@vitbhopal.ac.in",
+    "summary": "Assistant Professor in the School of Computing Science and Engineering since 2021, with a PhD from MANIT Bhopal. Works on machine learning and teaching computers to classify images.",
+    "background": {
+      "sources": [
+        {
+          "label": "VIT Bhopal research directory",
+          "url": "https://vitbhopal.irins.org/profile/343865"
+        }
+      ],
+      "education": [
+        {
+          "degree": "PhD",
+          "institution": "MANIT Bhopal",
+          "year": "2021"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Assistant Professor",
+          "organisation": "VIT Bhopal University",
+          "period": "2021 to present"
+        }
+      ],
+      "researchAreas": [
+        "Machine learning",
+        "Deep learning",
+        "Image classification"
+      ]
+    },
+    "background_status": "researched"
+  },
+  {
+    "name": "Dr. Susant Kumar Panigrahi",
+    "designation": null,
+    "department": "Unspecified",
+    "school": null,
+    "email": "susant.kumar@vitbhopal.ac.in",
+    "summary": "Assistant Professor in the School of Electrical and Electronics Engineering, who researches recovering clear images from damaged or incomplete data. Has 12 publications.",
+    "background": {
+      "sources": [
+        {
+          "label": "VIT Bhopal research directory",
+          "url": "https://vitbhopal.irins.org/faculty/index/School+of+Electrical+and+Electronics+Engineering"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Assistant Professor, School of Electrical and Electronics Engineering",
+          "organisation": "VIT Bhopal University"
+        }
+      ],
+      "researchAreas": [
+        "Inverse problems in image processing"
+      ],
+      "highlights": [
+        "12 publications",
+        "Convener of a national symposium on intelligent systems"
+      ]
+    },
+    "background_status": "researched"
+  },
+  {
+    "name": "Dr. L Shakeera",
+    "designation": null,
+    "department": "Unspecified",
+    "school": null,
+    "email": "shakkeera.l@vitbhopal.ac.in",
+    "summary": "Researches privacy and trust in computing, with an international patent on keeping patients safe and their data private in online health systems. Has also published on using blockchain to check whether information is credible.",
+    "background": {
+      "sources": [
+        {
+          "label": "VIT Bhopal Centre of Excellence in Cyber Security",
+          "url": "https://vitbhopal.ac.in/secure/"
+        }
+      ],
+      "researchAreas": [
+        "Patient privacy in e-health",
+        "Internet of Things",
+        "Blockchain"
+      ],
+      "highlights": [
+        "International patent on privacy in e-health"
       ]
     },
     "background_status": "researched"
