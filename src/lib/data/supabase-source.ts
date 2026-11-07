@@ -14,8 +14,9 @@ import type {
 import type { DataSource, PageOf } from "./source";
 import { DEFAULT_PAGE_SIZE } from "./source";
 
+// rank_score is unused by the page, but search_faculty can only sort on columns selected here.
 const SUMMARY_COLUMNS =
-  "id,slug,name,designation,department,school,rating_count,avg_evaluation,avg_behaviour,avg_internals,avg_teaching,avg_overall,class_average,created_at";
+  "id,slug,name,designation,department,school,rating_count,avg_evaluation,avg_behaviour,avg_internals,avg_teaching,avg_overall,class_average,created_at,rank_score";
 
 const PROFILE_COLUMNS = `${SUMMARY_COLUMNS},email,summary,background,background_status`;
 
