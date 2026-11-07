@@ -11,7 +11,7 @@ export function SiteHeader() {
   return (
     <header>
       <div className="bg-page">
-        <div className="wrap grid grid-cols-[1fr_auto] items-center gap-x-4 gap-y-3 py-3 md:grid-cols-[auto_minmax(0,1fr)_auto]">
+        <div className="wrap grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 gap-y-3 py-3 md:grid-cols-[auto_minmax(0,1fr)_auto]">
           <Logo />
           <div className="col-span-2 row-start-2 mx-auto w-full max-w-2xl md:col-span-1 md:col-start-2 md:row-start-1">
             <SearchBox />
@@ -19,7 +19,7 @@ export function SiteHeader() {
           <div className="flex items-center justify-end gap-2 md:col-start-3">
             <Link href="/faculty/new" className="btn btn-primary">
               <PlusIcon />
-              <span>Add Faculty</span>
+              <span className="sr-only sm:not-sr-only">Add Faculty</span>
             </Link>
             <Suspense fallback={null}>
               <UserMenu />
