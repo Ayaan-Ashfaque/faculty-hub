@@ -4,14 +4,14 @@
 > This file is the single source of truth. Everything needed to pick the work back up is here.
 > Claude: read this whole file first, then do the task under **▶ NEXT ACTION**. Update this file after every finished feature.
 
-**Last updated:** 2026-11-07 — Live at https://facultyhub-vitb.vercel.app. Sign-in works. Backgrounds loaded for 270 of 329 faculty. Earlier ratings: 157 matched, tagged "Earlier rating". Second site not imported: needs an export from its owner. Part 8 checks pending. 59 faculty have no background; 12 have no department. Waiting on Ayaan: what to do about contact-list people who appear to have left.
+**Last updated:** 2026-11-07 — Live at https://facultyhub-vitb.vercel.app. Sign-in works. Backgrounds loaded for 270 of 329 faculty. Earlier ratings: 157 matched, tagged "Earlier rating". Second site not imported: needs an export from its owner. Part 8 checks confirmed by Ayaan, including personal Gmail being refused at sign-in. 59 faculty have no background; 12 have no department. Waiting on Ayaan: what to do about contact-list people who appear to have left.
 
 ---
 
 ## ▶ NEXT ACTION
 
-1. Continue `DEPLOYMENT_GUIDE.md` from Part 8. Code is pushed; git identity is set for this repo.
-3. After launch, work through the checks in Part 8 of the guide. These cover what could not be tested locally.
+1. Deployment is finished, including Part 8. Code is pushed; git identity is set for this repo.
+3. Part 8 checks are done (confirmed by Ayaan 2026-11-07).
 4. Ask Ayaan whether to hide the people who appear to have left (see **Faculty backgrounds**).
 
 The Workflow tool was unavailable in the last session, and the Agent tool needs the user to ask for it, so work was done directly.
@@ -71,11 +71,11 @@ A website for VIT Bhopal students: faculty ratings, anonymous remarks, faculty b
 
 **Test results on 2026-11-07:** 87 logic, database and data tests passed (`npx vitest run`). 70 browser checks passed across 13 pages, both themes, phone and desktop widths (`npx next build`, then `npx playwright test`). ESLint and TypeScript clean. The production build passes.
 
-**Never run on the real services:** Supabase login, the Before User Created hook, PostgREST, Vercel and `npm run seed`. `src/lib/data/supabase-source.ts` has not run against a live database. Database rules were tested on PGlite (Postgres in a test process), not on Supabase.
+**Now proven live:** Supabase login, the Before User Created hook (a personal email is refused), and the live database queries. Database rules were otherwise tested on PGlite.
 
 ## Pending features
 
-- [ ] Live deployment and the Part 8 checks in `DEPLOYMENT_GUIDE.md`
+- [x] Live deployment and the Part 8 checks in `DEPLOYMENT_GUIDE.md`
 - [ ] Faculty backgrounds: 231 official bios to summarise, then a web search for faculty with no bio
 - [ ] Department names mix contact-list labels and website labels (for example "Computing Science and Engineering" and "Computer Science and Engineering (Core)"). 13 people have none. Tidy before or soon after launch
 
