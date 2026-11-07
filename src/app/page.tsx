@@ -105,7 +105,7 @@ export default async function HomePage() {
   return (
     <div className="wrap py-6">
       <h1 className="sr-only">{SITE.name}: faculty ratings for VIT Bhopal students</h1>
-      <AdsRow totalRatings={stats.totalRatings} />
+      <AdsRow totalRatings={stats.totalRatings} totalFaculty={stats.totalFaculty} />
       <div className="mt-3">
         <LoginBenefits />
       </div>

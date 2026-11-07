@@ -2,7 +2,7 @@ import { PromotionsAd } from "./PromotionsAd";
 import { RatingsStat } from "./RatingsStat";
 import { SwayamvarAd } from "./SwayamvarAd";
 
-export function AdsRow({ totalRatings }: { totalRatings: number }) {
+export function AdsRow({ totalRatings, totalFaculty }: { totalRatings: number; totalFaculty: number }) {
   return (
     <section
       aria-label="Announcements"
@@ -11,7 +11,7 @@ export function AdsRow({ totalRatings }: { totalRatings: number }) {
       <SwayamvarAd />
       {/* Grid gaps only exist between rows, so a hidden promotions block leaves none behind. */}
       <div className="grid auto-rows-fr gap-3">
-        <RatingsStat totalRatings={totalRatings} />
+        <RatingsStat totalRatings={totalRatings} totalFaculty={totalFaculty} />
         <PromotionsAd />
       </div>
     </section>

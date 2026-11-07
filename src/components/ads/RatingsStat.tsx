@@ -1,13 +1,29 @@
 import { StarIcon } from "@/components/ui/icons";
 import { formatCount } from "@/lib/format";
 
-export function RatingsStat({ totalRatings }: { totalRatings: number }) {
+interface RatingsStatProps {
+  totalRatings: number;
+  totalFaculty: number;
+}
+
+export function RatingsStat({ totalRatings, totalFaculty }: RatingsStatProps) {
   return (
     <div className="panel relative flex flex-col justify-center overflow-hidden p-5">
-      <p className="text-sm font-bold text-ink-2">Numbers of available faculty ratings</p>
-      <p className="mt-2 text-5xl font-semibold leading-none text-ink proportional-nums">
-        {formatCount(totalRatings)}
-      </p>
+      <dl className="flex flex-wrap gap-x-10 gap-y-4">
+        <div>
+          <dt className="text-sm font-bold text-ink-2">Available ratings</dt>
+          <dd className="mt-2 text-5xl font-semibold leading-none text-ink proportional-nums">
+            {formatCount(totalRatings)}
+            {totalRatings > 0 && "+"}
+          </dd>
+        </div>
+        <div>
+          <dt className="text-sm font-bold text-ink-2">Total teachers</dt>
+          <dd className="mt-2 text-5xl font-semibold leading-none text-ink proportional-nums">
+            {formatCount(totalFaculty)}
+          </dd>
+        </div>
+      </dl>
       <div
         aria-hidden="true"
         className="pointer-events-none absolute bottom-3 right-3 flex gap-1 text-accent-ink opacity-20"

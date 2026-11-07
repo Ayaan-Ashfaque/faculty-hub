@@ -66,7 +66,7 @@ test("the ads and footer say and link what they should", async ({ page, context 
   await expect(button).toHaveAttribute("href", new RegExp(url));
   await expect(button).toHaveAttribute("target", "_blank");
 
-  await expect(page.getByText("Numbers of available faculty ratings")).toBeVisible();
+  await expect(page.getByText("Available ratings")).toBeVisible();
   await expect(page.getByText("Contact for paid promotions")).toBeVisible();
   await expect(page.getByRole("link", { name: "deeeeeep.space32@gmail.com" })).toHaveAttribute(
     "href",
