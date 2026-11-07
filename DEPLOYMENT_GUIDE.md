@@ -117,7 +117,7 @@ If the build fails with a message asking for the Supabase values, a variable is 
 **In Supabase, Authentication > URL Configuration:**
 
 1. Site URL: your site address.
-2. Redirect URLs: add `https://your-site-address/auth/callback`.
+2. Redirect URLs: add `https://your-site-address/**`, including the two stars at the end. If sign-in lands on a `localhost` page, this list or the Site URL is wrong.
 
 **In Google, Clients > your client:**
 

@@ -4,14 +4,13 @@
 > This file is the single source of truth. Everything needed to pick the work back up is here.
 > Claude: read this whole file first, then do the task under **▶ NEXT ACTION**. Update this file after every finished feature.
 
-**Last updated:** 2026-11-07 — Deployment Parts 1-3 done: Supabase tables created and faculty loaded (328 faculty, 161 directory, 159 phones). Public read works; phone table refused to signed-out callers. Parts 4-8 pending. Backgrounds not written yet.
+**Last updated:** 2026-11-07 — Deployment Parts 1-7 done. Live at https://facultyhub-vitb.vercel.app. Ayaan confirmed college sign-in works. Part 8 checks in progress. Backgrounds not written yet.
 
 ---
 
 ## ▶ NEXT ACTION
 
-1. Continue `DEPLOYMENT_GUIDE.md` from Part 4 (Parts 1-3 are done; `npm run seed` has been run). Claude runs `npm run seed`, installs `gh`, and pushes the code. Nothing has been committed or pushed yet, and git identity is not set. `git init` has been run.
-2. Before the first push, run `git status` and show Ayaan that `data/private/`, `.env.local` and `data/faculty/raw-*` are excluded.
+1. Continue `DEPLOYMENT_GUIDE.md` from Part 8. Code is pushed; git identity is set for this repo.
 3. After launch, work through the checks in Part 8 of the guide. These cover what could not be tested locally.
 4. Write faculty summaries in batches (see **Faculty backgrounds**), then run `node scripts/build-faculty.mjs` and `npm run seed`. This needs no redeploy.
 
@@ -164,3 +163,7 @@ Defined in `supabase/schema.sql`. Run it once in the Supabase SQL Editor.
 ## Next development tasks
 
 See **▶ NEXT ACTION** at the top.
+
+## Footer links: intentional
+
+The footer GitHub links (`ayu-rox007`, `hey-anurima`) stay as they are on purpose, even though they lead to not-found pages. Ayaan chose this. Do not change them or raise it again.
