@@ -8,14 +8,16 @@ interface RatingsStatProps {
 }
 
 export function RatingsStat({ totalRatings, totalFaculty }: RatingsStatProps) {
+  const availableRatings = totalRatings + EARLIER_RATINGS_TOTAL;
+
   return (
     <div className="panel relative flex flex-col justify-center overflow-hidden p-5">
       <dl className="flex flex-wrap gap-x-10 gap-y-4">
         <div>
           <dt className="text-sm font-bold text-ink-2">Available ratings</dt>
           <dd className="mt-2 text-5xl font-semibold leading-none text-ink proportional-nums">
-            {formatCount(totalRatings)}
-            {totalRatings > 0 && "+"}
+            {formatCount(availableRatings)}
+            {availableRatings > 0 && "+"}
           </dd>
         </div>
         <div>
@@ -26,7 +28,7 @@ export function RatingsStat({ totalRatings, totalFaculty }: RatingsStatProps) {
         </div>
       </dl>
       <p className="mt-3 text-sm text-ink-3">
-        Plus {formatCount(EARLIER_RATINGS_TOTAL)} earlier ratings from another student site
+        Some ratings are taken from previous rating sites
       </p>
       <div
         aria-hidden="true"
