@@ -316,14 +316,11 @@ describe("submitting a rating", () => {
   });
 });
 
-describe("remark language filter", () => {
-  it.each(["what a sh1t class", "fuuuck this", "total BASTARD"])("blocks %s", async (remark) => {
-    await expect(as("authenticated", student, () => submit(faculty1, [3, 3, 3, 3], [null, null, null], remark))).rejects.toThrow(
-      /REMARK_BLOCKED/,
-    );
-  });
-
+describe("remark language", () => {
   it.each([
+    "what a sh1t class",
+    "fuuuck this",
+    "total BASTARD",
     "Fair assessment in every class because of clear rubrics",
     "Great at mechanics and thermodynamics",
     "Starts from the abc of the topic",
@@ -414,7 +411,7 @@ describe("adding a faculty", () => {
       await expect(add("12", "Physics")).rejects.toThrow(/NAME_INVALID/);
       await expect(add("Dr. <script>", "Physics")).rejects.toThrow(/NAME_INVALID/);
       await expect(add("Dr. Bitch", "Physics")).rejects.toThrow(/NAME_BLOCKED/);
-      await expect(add("Dr. Left Behind", "Physics", "this is shit")).rejects.toThrow(/REMARK_BLOCKED/);
+      await expect(add("Dr. Left Behind", "Physics", "ab")).rejects.toThrow(/REMARK_LENGTH/);
     });
     expect((await db.query("select 1 from public.faculty where name = 'Dr. Left Behind'")).rows).toHaveLength(0);
   });

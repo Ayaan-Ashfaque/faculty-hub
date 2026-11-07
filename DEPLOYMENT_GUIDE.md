@@ -150,7 +150,7 @@ On the Google consent screen, students will see `abcd.supabase.co` rather than F
 - To hide a remark or faculty, set `hidden` to true.
 - To restore a remark hidden by reports, set `hidden` to false and `reviewed` to true. It then cannot be auto-hidden again.
 - Five reports from different visitors hide a remark automatically. Check these often.
-- To block more words, add rows to `blocked_terms` in the `private` schema.
+- Remarks have no word filter. Faculty names, departments and designations do. To block more words in those, add rows to `blocked_terms` in the `private` schema.
 
 **Security warnings.** Supabase's Security Advisor will flag `report_remark`, `my_rating`, `submit_rating`, `add_faculty_with_rating` and `get_directory_phones`. These warnings are expected: the site is meant to call those functions, and each one checks who is calling.
 

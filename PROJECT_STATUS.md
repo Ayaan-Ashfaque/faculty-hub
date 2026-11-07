@@ -4,7 +4,7 @@
 > This file is the single source of truth. Everything needed to pick the work back up is here.
 > Claude: read this whole file first, then do the task under **▶ NEXT ACTION**. Update this file after every finished feature.
 
-**Last updated:** 2026-11-07 — Live at https://facultyhub-vitb.vercel.app. Sign-in works. Backgrounds loaded for 270 of 329 faculty. Earlier ratings: 157 matched, tagged "Earlier rating". Second site not imported: needs an export from its owner. Part 8 checks confirmed by Ayaan, including personal Gmail being refused at sign-in. 59 faculty have no background; 12 have no department. Waiting on Ayaan: what to do about contact-list people who appear to have left.
+**Last updated:** 2026-11-07 — Live at https://facultyhub-vitb.vercel.app. Sign-in works. Backgrounds loaded for 270 of 329 faculty. Earlier ratings: 157 matched, tagged "Earlier rating". Second site not imported: needs an export from its owner. Part 8 checks confirmed by Ayaan, including personal Gmail being refused at sign-in. 59 faculty have no background; 12 have no department. Ayaan decided (2026-11-07) to keep people who appear to have left visible.
 
 ---
 
@@ -12,7 +12,7 @@
 
 1. Deployment is finished, including Part 8. Code is pushed; git identity is set for this repo.
 3. Part 8 checks are done (confirmed by Ayaan 2026-11-07).
-4. Ask Ayaan whether to hide the people who appear to have left (see **Faculty backgrounds**).
+4. Do not hide people who appear to have left: Ayaan decided to keep them visible (see **Faculty backgrounds**).
 
 The Workflow tool was unavailable in the last session, and the Agent tool needs the user to ask for it, so work was done directly.
 
@@ -82,6 +82,7 @@ A website for VIT Bhopal students: faculty ratings, anonymous remarks, faculty b
 ## Waiting on Ayaan
 
 Nothing right now. Decisions made on 2026-11-07:
+- Remarks have no word filter, by Ayaan's choice. Names, departments and designations stay filtered. `supabase/allow-remark-language.sql` must be pasted into the SQL Editor for this to apply. Report-and-hide stays on.
 - Phone numbers need `@vitbhopal.ac.in` sign-in. Emails are public.
 - The paid-promotions box stays visible. Ayaan was told this conflicts with Vercel's free plan and that Vercel can take the site offline. Moving to Pro is needed before taking any money. Off switch: `PROMOTIONS.enabled` in `src/config/site.ts`.
 - Backgrounds: official bios first, then web search only for faculty with no bio.
@@ -96,7 +97,7 @@ Done: `data/faculty/summaries/01-05.json` come from official college bios. `06.j
 
 59 faculty have no background: no usable source could be tied to them. Search only with `allowed_domains` set to `vitbhopal.ac.in` and `vitbhopal.irins.org`, and check search summaries against the page: they mixed up people twice. Never use the profile that looks like Nitish Andola's or Swamy Baldev's (irins 343872): its career matches Dr. P. Narendra Babu.
 
-Appear to have left VIT Bhopal: Dr. Ribu Mathew (Manipal, 2023), Dr. Suchetana Sadhukan (UPES, left 2024). Possibly: Dr. Kanchan Lata Kashyap (IIIT Kottayam profile), Dr. Rabia Musheer (own tutoring listing), Dr. Jino Ramson (same name at GlobalFoundries, USA, unconfirmed). Nothing has been hidden yet.
+Appear to have left VIT Bhopal: Dr. Ribu Mathew (Manipal, 2023), Dr. Suchetana Sadhukan (UPES, left 2024). Possibly: Dr. Kanchan Lata Kashyap (IIIT Kottayam profile), Dr. Rabia Musheer (own tutoring listing), Dr. Jino Ramson (same name at GlobalFoundries, USA, unconfirmed). Ayaan decided on 2026-11-07 not to hide Dr. Ribu Mathew or Dr. Suchetana Sadhukan, so nothing is hidden. Their phone numbers stay visible to signed-in students. Do not raise this again unless Ayaan asks.
 
 After a change run `node scripts/build-faculty.mjs`, `npm run seed`, `node scripts/build-earlier-ratings.mjs`, `node scripts/apply-earlier-rank.mjs`. The seed never clears a saved background, so remove a wrong one by hand.
 

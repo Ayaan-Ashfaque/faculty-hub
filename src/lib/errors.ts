@@ -5,7 +5,6 @@ const MESSAGES: Record<string, string> = {
   FACULTY_NOT_FOUND: "We could not find that faculty.",
   RATE_LIMITED: "You have done this too many times today. Please try again tomorrow.",
   REMARK_LENGTH: "Remarks need to be between 3 and 600 characters.",
-  REMARK_BLOCKED: "Please rephrase your remark. It contains language that is not allowed here.",
   NAME_INVALID: "Please enter the faculty's full name using letters only.",
   NAME_BLOCKED: "Please check the details. They contain language that is not allowed here.",
   DEPARTMENT_INVALID: "Please enter the department.",

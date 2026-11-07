@@ -47,7 +47,7 @@ create table if not exists private.rate_limits (
   primary key (actor_hash, action, day)
 );
 
--- Words that are rejected in remarks and faculty names. Add a row to block more.
+-- Words that are rejected in faculty names, departments and designations. Remarks are not filtered. Add a row to block more.
 create table if not exists private.blocked_terms (
   term text primary key
 );
@@ -541,9 +541,6 @@ begin
   if v_remark is not null then
     if char_length(v_remark) < 3 or char_length(v_remark) > 600 then
       raise exception 'REMARK_LENGTH';
-    end if;
-    if private.contains_blocked_term(v_remark) then
-      raise exception 'REMARK_BLOCKED';
     end if;
   end if;
 
