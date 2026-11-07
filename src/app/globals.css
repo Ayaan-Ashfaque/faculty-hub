@@ -1,0 +1,443 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/*
+ * Theme tokens. Components use these through Tailwind, for example bg-surface,
+ * text-ink-2 and border-line. Never write a raw colour in a component.
+ * The default look is dark. The toggle sets data-theme on <html>.
+ */
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --page: #000000;
+  --surface: #1b1b1b;
+  --surface-2: #2a2a2a;
+  --surface-3: #3a3a3a;
+  --line: #333333;
+
+  --ink: #ffffff;
+  --ink-2: #c6c6c6;
+  --ink-3: #a3a3a3;
+
+  --accent: #ff9000;
+  --accent-hover: #ffa733;
+  --on-accent: #000000;
+  /* Orange used as text. Differs between themes to stay readable. */
+  --accent-ink: #ff9000;
+
+  --band-high: #4ade80;
+  --band-medium: #fbbf24;
+  --band-low: #f87171;
+  --band-high-bg: #0f2f1c;
+  --band-medium-bg: #33280a;
+  --band-low-bg: #3a1414;
+
+  --danger: #f87171;
+  --danger-bg: #3a1414;
+  --success: #4ade80;
+  --success-bg: #0f2f1c;
+
+  /* Chart colours, checked for colour blindness against --surface. */
+  --series-1: #d27000;
+  --series-2: #3987e5;
+  --series-3: #199e70;
+  --series-4: #9085e9;
+
+  --thumb-from: 22%;
+  --thumb-to: 9%;
+  --thumb-saturation: 26%;
+  --thumb-letters: rgb(255 255 255 / 0.9);
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.6);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --page: #f4f4f4;
+  --surface: #ffffff;
+  --surface-2: #ececec;
+  --surface-3: #dddddd;
+  --line: #d9d9d9;
+
+  --ink: #111111;
+  --ink-2: #3d3d3d;
+  --ink-3: #5c5c5c;
+
+  --accent: #ff9000;
+  --accent-hover: #f08400;
+  --on-accent: #000000;
+  --accent-ink: #a34a00;
+
+  --band-high: #166534;
+  --band-medium: #854d0e;
+  --band-low: #b91c1c;
+  --band-high-bg: #dcfce7;
+  --band-medium-bg: #fef3c7;
+  --band-low-bg: #fee2e2;
+
+  --danger: #b91c1c;
+  --danger-bg: #fee2e2;
+  --success: #166534;
+  --success-bg: #dcfce7;
+
+  --series-1: #c96a00;
+  --series-2: #2a78d6;
+  --series-3: #1baf7a;
+  --series-4: #6250d6;
+
+  --thumb-from: 90%;
+  --thumb-to: 78%;
+  --thumb-saturation: 34%;
+  --thumb-letters: rgb(0 0 0 / 0.72);
+  --shadow: 0 1px 3px rgb(0 0 0 / 0.12);
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-on-accent: var(--on-accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-band-high: var(--band-high);
+  --color-band-medium: var(--band-medium);
+  --color-band-low: var(--band-low);
+  --color-band-high-bg: var(--band-high-bg);
+  --color-band-medium-bg: var(--band-medium-bg);
+  --color-band-low-bg: var(--band-low-bg);
+  --color-danger: var(--danger);
+  --color-danger-bg: var(--danger-bg);
+  --color-success: var(--success);
+  --color-success-bg: var(--success-bg);
+  --color-series-1: var(--series-1);
+  --color-series-2: var(--series-2);
+  --color-series-3: var(--series-3);
+  --color-series-4: var(--series-4);
+  --font-sans: Arial, Helvetica, "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@layer components {
+  /* The page gutter. Every full-width section sits inside this. */
+  .wrap {
+    width: 100%;
+    max-width: 1440px;
+    margin-inline: auto;
+    padding-inline: 16px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 40px;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.2;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 120ms ease, color 120ms ease, border-color 120ms ease;
+  }
+
+  .btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+  }
+
+  .btn-primary {
+    background: var(--accent);
+    color: var(--on-accent);
+  }
+
+  .btn-primary:hover:not(:disabled) {
+    background: var(--accent-hover);
+  }
+
+  .btn-ghost {
+    background: var(--surface-2);
+    color: var(--ink);
+  }
+
+  .btn-ghost:hover:not(:disabled) {
+    background: var(--surface-3);
+  }
+
+  .btn-danger {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  .panel {
+    border-radius: 6px;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+  }
+
+  .input {
+    width: 100%;
+    min-height: 40px;
+    padding: 8px 12px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: var(--surface-2);
+    color: var(--ink);
+    font-size: 16px;
+  }
+
+  .input::placeholder {
+    color: var(--ink-3);
+  }
+
+  .input:focus {
+    border-color: var(--accent);
+    outline: none;
+  }
+
+  .field-label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .field-hint {
+    margin-top: 4px;
+    font-size: 13px;
+    color: var(--ink-3);
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 32px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: var(--surface-2);
+    color: var(--ink);
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: background-color 120ms ease, color 120ms ease;
+  }
+
+  .chip:hover {
+    background: var(--accent);
+    color: var(--on-accent);
+  }
+
+  .chip[aria-current="true"],
+  .chip[aria-pressed="true"] {
+    background: var(--accent);
+    color: var(--on-accent);
+  }
+
+  .section-title {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--ink);
+  }
+
+  .link {
+    color: var(--accent-ink);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  /* The square page buttons under long lists. */
+  .page-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+    height: 40px;
+    padding-inline: 12px;
+    border-radius: 6px;
+    background: var(--surface-2);
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .page-button:hover {
+    background: var(--surface-3);
+  }
+
+  .page-button[aria-current="page"] {
+    background: var(--accent);
+    color: var(--on-accent);
+  }
+
+  /* A generated tile that stands in for a photo. --hue is set per person. */
+  .thumb {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 4px;
+    background: linear-gradient(
+      135deg,
+      hsl(var(--hue, 30) var(--thumb-saturation) var(--thumb-from)),
+      hsl(var(--hue, 30) var(--thumb-saturation) var(--thumb-to))
+    );
+  }
+
+  .thumb-letters {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--thumb-letters);
+    font-size: clamp(32px, 5vw, 44px);
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+
+  /* Tiny badge sitting over a thumbnail. Always light text on dark. */
+  .thumb-badge {
+    position: absolute;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 6px;
+    border-radius: 3px;
+    background: rgb(0 0 0 / 0.8);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  /* Wide content such as tables and the slot grid scrolls inside this. */
+  .scroll-x {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0ms !important;
+    animation-duration: 0ms !important;
+  }
+}
+
+/*
+ * Palette for the VITB Swayamvar invitation card, the one component allowed its
+ * own colours. Every text colour here is at least 4.5:1 on both gradient stops.
+ */
+:root,
+[data-theme="dark"] {
+  --ad-bg-from: #4a0f25;
+  --ad-bg-to: #0f0609;
+  --ad-ink: #fbf3e4;
+  --ad-ink-2: #eadfcb;
+  --ad-gold: #e6c67e;
+  --ad-hairline: #b8954f;
+  --ad-button: #d9b45f;
+  --ad-button-hover: #e8c877;
+  --ad-on-button: #2a0a16;
+  --ad-focus: #fbf3e4;
+}
+
+[data-theme="light"] {
+  --ad-bg-from: #fffaf0;
+  --ad-bg-to: #f5e9d3;
+  --ad-ink: #4a0f25;
+  --ad-ink-2: #5c2336;
+  --ad-gold: #74500c;
+  --ad-hairline: #b8954f;
+  --ad-button: #cfa544;
+  --ad-button-hover: #dcb65c;
+  --ad-on-button: #2a0a16;
+  --ad-focus: #4a0f25;
+}
+
+@theme inline {
+  --color-ad-ink-2: var(--ad-ink-2);
+  --color-ad-gold: var(--ad-gold);
+}
+
+@layer components {
+  .ad-invite {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 36px 28px;
+    border-radius: 6px;
+    background: linear-gradient(140deg, var(--ad-bg-from), var(--ad-bg-to));
+    color: var(--ad-ink);
+    font-family: Georgia, "Times New Roman", serif;
+    text-align: center;
+    box-shadow: var(--shadow);
+  }
+
+  /* The gold hairline, set in from the edge like a printed invitation. */
+  .ad-invite::before {
+    content: "";
+    position: absolute;
+    inset: 8px;
+    border: 1px solid var(--ad-hairline);
+    border-radius: 3px;
+    pointer-events: none;
+  }
+
+  .btn-gold {
+    background: var(--ad-button);
+    color: var(--ad-on-button);
+  }
+
+  .btn-gold:hover {
+    background: var(--ad-button-hover);
+  }
+
+  /* One titled block of text on the guidelines, privacy and terms pages. */
+  .doc-section {
+    padding: 20px;
+    color: var(--ink-2);
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .doc-section > * + * {
+    margin-top: 8px;
+  }
+
+  .doc-section ul {
+    padding-left: 20px;
+    list-style: disc;
+  }
+}
+
+/* Unlayered, because the site-wide focus ring above is too. The orange is hard to see on ivory. */
+.ad-invite :focus-visible {
+  outline-color: var(--ad-focus);
+}

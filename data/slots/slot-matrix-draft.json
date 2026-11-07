@@ -1,0 +1,199 @@
+{
+  "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+  "periods": [
+    { "start": "08:30", "end": "10:00" },
+    { "start": "10:05", "end": "11:35" },
+    { "start": "11:40", "end": "13:10" },
+    { "start": "13:15", "end": "14:45" },
+    { "start": "14:50", "end": "16:20" },
+    { "start": "16:25", "end": "17:55" },
+    { "start": "18:00", "end": "19:30" }
+  ],
+  "cells": [
+    [["A11"], ["D11"], ["A12"], ["D12"], ["A13"], ["D13"]],
+    [["B11"], ["E11"], ["B12"], ["E12"], ["B13"], ["E13"]],
+    [["C11"], ["F11"], ["C12"], ["F12"], ["C13"], ["F13"]],
+    [["A21"], ["D21"], ["A22"], ["D22"], ["A23"], ["D23"]],
+    [["A14"], ["E14"], ["B14"], ["F14"], ["C14"], ["D14"]],
+    [["B21"], ["E21"], ["B22"], ["E22"], ["B23"], ["D24"]],
+    [["C21"], ["F21"], ["A24"], ["F22"], ["B24"], ["E23"]]
+  ],
+  "labSlots": null,
+  "sources": [
+    {
+      "name": "Saved VTOP student timetable page (timetable_response.html in VITAMIN-App)",
+      "url": "https://github.com/Parth-bot-crypto26/VITAMIN-App",
+      "kind": "saved VTOP output, third-party copy",
+      "semester": "Winter 2025-26 (inferred: class id prefix BL20252605, registered 08 to 10 Jan 2026; the file has no semester text)",
+      "result": "42 of 42 cells match, all 7 start and end times match, THEORY rows only, 0 LAB rows",
+      "weight": "strongest source found"
+    },
+    {
+      "name": "Saved VTOP mock registration pages (courses/*.html in ffcs-timetable-vitb)",
+      "url": "https://github.com/mkp151203/ffcs-timetable-vitb",
+      "kind": "saved VTOP output, third-party copy",
+      "semester": "Winter 2025-26 (stated on the pages, captured 23 Dec 2025)",
+      "result": "146 offering rows across 8 pages. 34 of the 42 codes appear, none outside the grid, 0 L-codes. Gives no days or times, so it supports the codes and clash behaviour only.",
+      "weight": "strong for bundles and clash behaviour"
+    },
+    {
+      "name": "Ultimate FFCS, VIT Bhopal",
+      "url": "https://ultimateffcs.in/bhopal",
+      "kind": "student tool",
+      "semester": "labelled Winter Semester 2026-27",
+      "result": "42 of 42 in the JS bundle and 42 of 42 in the rendered table"
+    },
+    {
+      "name": "VIT Bhopal FFCS Timetable Maker",
+      "url": "https://ffcs-timetable.vercel.app/",
+      "kind": "student tool",
+      "lineage": "same code as github.com/mkp151203/ffcs-timetable-vitb (app.js hash identical)",
+      "result": "42 of 42"
+    },
+    {
+      "name": "VITB FFCS timetable planner",
+      "url": "https://vitb-ffcs-timetable-planner.vercel.app/",
+      "kind": "student tool",
+      "lineage": "same code as github.com/NEEL-Dev17/vitb-ffcs-timetable-planner-2025 (script.js hash identical)",
+      "result": "42 of 42"
+    },
+    {
+      "name": "Faculty Review Portal FFCS maker",
+      "url": "https://faculty-rating.vercel.app/ffcs-maker",
+      "kind": "student tool",
+      "result": "42 of 42"
+    },
+    {
+      "name": "Vit FFCS Time Table",
+      "url": "https://vit-ffcs.vercel.app/",
+      "kind": "student tool",
+      "result": "42 of 42"
+    },
+    {
+      "name": "FFCS-PLANNER-VITB",
+      "url": "https://github.com/Rudragupta23/FFCS-PLANNER-VITB",
+      "kind": "student tool",
+      "result": "42 of 42"
+    },
+    {
+      "name": "FFCS-VITB-Maker",
+      "url": "https://github.com/Cyb3rGhoul/FFCS-VITB-Maker",
+      "kind": "student tool",
+      "result": "42 of 42. The oldest commit (16 Aug 2024) has the same cell order and the same times, so the grid has held for over two years."
+    },
+    {
+      "name": "VIT-Bhopal-FFCS-Faculty-Ratings",
+      "url": "https://github.com/MangalNathYadav/VIT-Bhopal-FFCS-Faculty-Ratings",
+      "kind": "student tool with offering data",
+      "result": "42 of 42"
+    },
+    {
+      "name": "vit-bhopal-ffcs-builder",
+      "url": "https://github.com/prapathaknavnirman-talentx/vit-bhopal-ffcs-builder",
+      "kind": "student tool with offering data",
+      "result": "42 of 42"
+    },
+    {
+      "name": "FFCS_Manager (SlotWise)",
+      "url": "https://github.com/sarthak806/FFCS_Manager",
+      "kind": "student tool",
+      "result": "35 of 35. Monday to Friday only, Saturday row missing."
+    }
+  ],
+  "confidence": {
+    "status": "provisional until the owner supplies the official matrix",
+    "gridCodes": "high",
+    "periodTimes": "high",
+    "validForWinter2026_27": "medium: the newest VTOP evidence is Winter 2025-26; no VTOP data for 2026-27 was reachable, though student tools built in Nov 2026 use the same grid",
+    "labs": "medium: no separate lab codes in any real data, but no pure lab course was seen on a VTOP page",
+    "clashRules": "low: VTOP flags some clashes that plain overlap does not explain, and the exact rule is unknown",
+    "officialPublicChart": "none found"
+  },
+  "disagreements": [
+    {
+      "id": "grid-cells",
+      "topic": "Slot code in any cell",
+      "finding": "No disagreement. Every source that gives a grid matches every cell it gives.",
+      "status": "resolved"
+    },
+    {
+      "id": "saturday",
+      "topic": "Whether Saturday exists",
+      "positions": ["FFCS_Manager omits Saturday", "the saved VTOP page and every other tool include it"],
+      "resolution": "Keep Saturday. The VTOP page has a SAT row.",
+      "note": "E13, F13, D23, D14, D24 and E23 appear in no offering seen in the data, so Saturday may be lightly used, but the row exists.",
+      "status": "resolved"
+    },
+    {
+      "id": "lab-codes",
+      "topic": "Separate lab slots",
+      "positions": [
+        "ultimateffcs.in/bhopal: no separate lab slots, labs use the same 90-minute periods",
+        "faculty-rating.vercel.app/blog/vit-bhopal-ffcs-complete-guide: L1+L2, L31+L32, L15+L16 as 2-hour paired blocks",
+        "SmartCampus-360: uses L1+L2 style codes, but it is a coursework project with a generic A1/L1 scheme"
+      ],
+      "resolution": "No L-codes are used. There are 0 in the saved VTOP pages and 0 in 1,123 and 585 offering rows in the two datasets. The VTOP grid has no LAB row. The blog's codes match the Vellore, Chennai and AP format, and that site's own maker has no L cells.",
+      "status": "resolved for the data seen; pure lab courses unverified"
+    },
+    {
+      "id": "lunch",
+      "topic": "Lunch gap",
+      "positions": [
+        "VTOP and six tools draw a Lunch column between periods 3 and 4",
+        "ultimateffcs and FFCS-VITB-Maker show none",
+        "FFCS_Manager labels it 13:10 to 13:15"
+      ],
+      "resolution": "No real gap. Period 3 ends 13:10 and period 4 starts 13:15, the same 5 minutes as every other break. The Lunch column has no duration.",
+      "status": "resolved"
+    },
+    {
+      "id": "clash-rule",
+      "topic": "What counts as a clash",
+      "positions": [
+        "ultimateffcs and faculty-rating: only a shared period clashes",
+        "FFCS-PLANNER-VITB: fixed pairs C11-A21, C12-A22, C13-A23, F11-D21, F12-D22, F13-D23",
+        "ffcs-timetable-vitb: group C11+C12+C13 against A21+A22+A23 only",
+        "VTOP mock pages: flag A21 with C11, A21+A22 with C11/C12, A21+A22+A23 with C11/C12/C13 and D21+D22 with F11/F12, but show NONE for A21+A23, A23 and B14+D21 while C11, C13 or F11 were registered"
+      ],
+      "testResult": "84 distinct row and status checks: plain overlap wrong in 6, the fixed pair map wrong in 4.",
+      "counterExample": "A saved VTOP timetable holds C11 together with A21+A22+A23, and F11+F12 together with B14+D21.",
+      "softClashPairs": [
+        ["C11", "A21"], ["C12", "A22"], ["C13", "A23"],
+        ["F11", "D21"], ["F12", "D22"], ["F13", "D23"]
+      ],
+      "softClashPairsNote": "Warning only, never a block. F13-D23 comes only from FFCS-PLANNER-VITB and has no VTOP evidence. Tests only covered offered A2x or D2x against registered C1x or F1x.",
+      "resolution": "Same code means a hard clash: no false positive in the sample. The listed pairs should be a warning. The real VTOP rule is not determined.",
+      "status": "open: ask the owner"
+    },
+    {
+      "id": "six-code-bundles",
+      "topic": "Bundles larger than three codes",
+      "positions": [
+        "VIT-Bhopal-FFCS-Faculty-Ratings lists 107 six-code rows for CSE1021, MAT1003 and MAT1031, such as A11+A12+A13+A14+D11+D12",
+        "no saved VTOP page shows a bundle above three codes, and vit-bhopal-ffcs-builder does not carry these courses"
+      ],
+      "resolution": "Unverified. It could be real or a data artefact. The maker should not cap bundles at three codes.",
+      "status": "open"
+    },
+    {
+      "id": "a27",
+      "topic": "Stray code A27",
+      "positions": ["VIT-Bhopal-FFCS-Faculty-Ratings lists A24+A24+A27 for ENG2005"],
+      "resolution": "Likely a typo in that dataset (inferred). A27 is in no grid and on no VTOP page.",
+      "status": "resolved as a data error"
+    },
+    {
+      "id": "credit-cap",
+      "topic": "Maximum credits",
+      "positions": ["VTOP mock page: maximum 27, minimum 16", "FFCS-PLANNER-VITB README: maximum 29"],
+      "resolution": "Use 27 and 16 from VTOP. These are Winter 2025-26 values.",
+      "status": "resolved for Winter 2025-26"
+    },
+    {
+      "id": "a21-friday",
+      "topic": "Search summary claiming A21 also meets Friday 18:00",
+      "resolution": "False. It came from a search summary, not a source. In every raw file A21 appears only at Monday 13:15, and Friday 18:00 is B24.",
+      "status": "resolved"
+    }
+  ]
+}
