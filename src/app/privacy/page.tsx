@@ -75,6 +75,15 @@ export default function PrivacyPage() {
         </section>
 
         <section className="panel doc-section">
+          <h2 className="section-title">Earlier ratings</h2>
+          <p>
+            Some profiles show earlier ratings from another student site, used with its owner&apos;s
+            approval. They are labelled, were not collected through Faculty-hub sign-in, and are
+            kept out of Faculty-hub averages and rating counts.
+          </p>
+        </section>
+
+        <section className="panel doc-section">
           <h2 className="section-title">Who runs the site</h2>
           <p>
             Supabase stores the site&apos;s data and runs sign-in. Vercel hosts the website. Google

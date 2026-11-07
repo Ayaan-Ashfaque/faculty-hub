@@ -1,4 +1,5 @@
 import { StarIcon } from "@/components/ui/icons";
+import { EARLIER_RATINGS_TOTAL } from "@/lib/earlier-ratings";
 import { formatCount } from "@/lib/format";
 
 interface RatingsStatProps {
@@ -24,6 +25,9 @@ export function RatingsStat({ totalRatings, totalFaculty }: RatingsStatProps) {
           </dd>
         </div>
       </dl>
+      <p className="mt-3 text-sm text-ink-3">
+        Plus {formatCount(EARLIER_RATINGS_TOTAL)} earlier ratings from another student site
+      </p>
       <div
         aria-hidden="true"
         className="pointer-events-none absolute bottom-3 right-3 flex gap-1 text-accent-ink opacity-20"

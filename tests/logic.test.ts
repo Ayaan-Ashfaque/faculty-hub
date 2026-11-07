@@ -132,3 +132,16 @@ describe("return path after sign-in", () => {
     },
   );
 });
+
+describe("earlier ratings", () => {
+  it("are complete, in range, and never carry a numeric class average", async () => {
+    const { default: data } = await import("../src/data/earlier-ratings.json");
+    for (const rating of Object.values(data)) {
+      for (const score of [rating.teaching, rating.evaluation, rating.behaviour, rating.internals, rating.overall]) {
+        expect(score).toBeGreaterThanOrEqual(1);
+        expect(score).toBeLessThanOrEqual(5);
+      }
+      expect(["high", "medium", "low", null]).toContain(rating.classAverage);
+    }
+  });
+});

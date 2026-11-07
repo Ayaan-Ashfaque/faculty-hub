@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { BackgroundPanel } from "@/components/faculty/BackgroundPanel";
 import { BandChip } from "@/components/faculty/BandChip";
+import { EarlierRatings } from "@/components/faculty/EarlierRatings";
 import { FacultyCard } from "@/components/faculty/FacultyCard";
 import { facultyHref, firstParam, parsePage } from "@/components/faculty/FacultyFilters";
 import { FacultyThumb } from "@/components/faculty/FacultyThumb";
@@ -11,6 +12,7 @@ import { RemarkList, RemarkListSkeleton } from "@/components/faculty/RemarkList"
 import { ScoreBars } from "@/components/faculty/ScoreBars";
 import { CheckIcon, ExternalIcon, StarIcon } from "@/components/ui/icons";
 import { getFacultyProfile, listFaculty } from "@/lib/data";
+import { getEarlierRating } from "@/lib/earlier-ratings";
 import { ratingsLabel } from "@/lib/format";
 import { formatRating } from "@/lib/ratings";
 import type {
@@ -238,6 +240,7 @@ async function Profile({ params, searchParams }: ProfileProps) {
   const [{ slug }, query] = await Promise.all([params, searchParams]);
   const faculty = await getFacultyProfile(slug);
   if (!faculty) notFound();
+  const earlierRating = getEarlierRating(faculty.slug);
 
   return (
     <div className={COLUMNS}>
@@ -255,6 +258,7 @@ async function Profile({ params, searchParams }: ProfileProps) {
         )}
 
         <RatingsPanel faculty={faculty} />
+      {earlierRating && <EarlierRatings rating={earlierRating} />}
 
         <BackgroundPanel summary={faculty.summary}>
           {hasBackgroundDetails(faculty.background) ? (

@@ -4,7 +4,7 @@
 > This file is the single source of truth. Everything needed to pick the work back up is here.
 > Claude: read this whole file first, then do the task under **▶ NEXT ACTION**. Update this file after every finished feature.
 
-**Last updated:** 2026-11-07 — Deployment Parts 1-7 done. Live at https://facultyhub-vitb.vercel.app. Ayaan confirmed college sign-in works. Part 8 checks in progress. Backgrounds not written yet.
+**Last updated:** 2026-11-07 — Live at https://facultyhub-vitb.vercel.app. Sign-in works. Earlier ratings from faculty-rating.vercel.app imported with owner approval as reported by Ayaan (156 matched, shown labelled and kept out of own averages and counts; rebuild with `node scripts/build-earlier-ratings.mjs`). Second site not imported: needs an export from its owner. Part 8 checks pending. Backgrounds not written yet.
 
 ---
 

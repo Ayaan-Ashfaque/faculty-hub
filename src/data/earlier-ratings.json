@@ -1,0 +1,1406 @@
+{
+  "abdul-rashid": {
+    "teaching": 3,
+    "evaluation": 4,
+    "behaviour": 4,
+    "internals": 4,
+    "overall": 3.75,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "abha-sharma": {
+    "teaching": 4,
+    "evaluation": 4,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 4.5,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "abha-trivedi": {
+    "teaching": 4.25,
+    "evaluation": 3.75,
+    "behaviour": 4.25,
+    "internals": 4,
+    "overall": 4.0625,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "abhay-vidyarthi": {
+    "teaching": 3.6,
+    "evaluation": 4,
+    "behaviour": 4.6,
+    "internals": 3.6,
+    "overall": 3.9,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "abhinav-kumar": {
+    "teaching": 4,
+    "evaluation": 4,
+    "behaviour": 4,
+    "internals": 4,
+    "overall": 4,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "abhishek-kumar-shukla": {
+    "teaching": 4,
+    "evaluation": 4.75,
+    "behaviour": 4.75,
+    "internals": 4,
+    "overall": 4.375,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "abhishek-raj": {
+    "teaching": 5,
+    "evaluation": 5,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 5,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "abhishek-shrivastava": {
+    "teaching": 1,
+    "evaluation": 1,
+    "behaviour": 1,
+    "internals": 1,
+    "overall": 1,
+    "classAverage": "low",
+    "remark": "Might not suit everyone"
+  },
+  "adarsh-patel": {
+    "teaching": 3,
+    "evaluation": 2.5,
+    "behaviour": 4,
+    "internals": 2.5,
+    "overall": 3,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "adnan-abbasi": {
+    "teaching": 1,
+    "evaluation": 1,
+    "behaviour": 1,
+    "internals": 3,
+    "overall": 1.5,
+    "classAverage": "medium",
+    "remark": "Might not suit everyone"
+  },
+  "ajay-kumar-bhurjee": {
+    "teaching": 2.6,
+    "evaluation": 2,
+    "behaviour": 3.3,
+    "internals": 2.6,
+    "overall": 2.6,
+    "classAverage": "low",
+    "remark": "Might not suit everyone"
+  },
+  "ajay-kumar-phulre": {
+    "teaching": 5,
+    "evaluation": 5,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 5,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "ajay-sharma": {
+    "teaching": 5,
+    "evaluation": 5,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 5,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "ajeet-singh": {
+    "teaching": 4,
+    "evaluation": 5,
+    "behaviour": 4.5,
+    "internals": 5,
+    "overall": 4.625,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "akshara-makrariya": {
+    "teaching": 5,
+    "evaluation": 4.5,
+    "behaviour": 5,
+    "internals": 4,
+    "overall": 4.625,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "amit-kumar-singh": {
+    "teaching": 4.375,
+    "evaluation": 4.375,
+    "behaviour": 4.875,
+    "internals": 4.5,
+    "overall": 4.53125,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "amrita-parashar": {
+    "teaching": 3,
+    "evaluation": 1,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 3.5,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "anand-motwani": {
+    "teaching": 3,
+    "evaluation": 2.6,
+    "behaviour": 2,
+    "internals": 2.3,
+    "overall": 2.5,
+    "classAverage": "medium",
+    "remark": "Might not suit everyone"
+  },
+  "anant-kant-shukla": {
+    "teaching": 4,
+    "evaluation": 3.5,
+    "behaviour": 4,
+    "internals": 3.5,
+    "overall": 3.75,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "anil-kumar-shukla": {
+    "teaching": 1,
+    "evaluation": 1,
+    "behaviour": 1,
+    "internals": 1,
+    "overall": 1,
+    "classAverage": "low",
+    "remark": "Might not suit everyone"
+  },
+  "anil-kumar-yadav": {
+    "teaching": 5,
+    "evaluation": 5,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 5,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "anita-yadav": {
+    "teaching": 4.5,
+    "evaluation": 5,
+    "behaviour": 4,
+    "internals": 5,
+    "overall": 4.625,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "anjali-mathur": {
+    "teaching": 4,
+    "evaluation": 5,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 4.75,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "ankit-pal": {
+    "teaching": 4,
+    "evaluation": 3,
+    "behaviour": 4,
+    "internals": 4.25,
+    "overall": 3.8125,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "ankur-beohar": {
+    "teaching": 4,
+    "evaluation": 3,
+    "behaviour": 4,
+    "internals": 3,
+    "overall": 3.5,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "ankur-jain": {
+    "teaching": 3,
+    "evaluation": 5,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 4.5,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "antima-jain": {
+    "teaching": 1,
+    "evaluation": 2,
+    "behaviour": 4,
+    "internals": 3,
+    "overall": 3,
+    "classAverage": null,
+    "remark": "Moderately Recommended"
+  },
+  "arindam-dutta": {
+    "teaching": 1,
+    "evaluation": 2,
+    "behaviour": 5,
+    "internals": 3,
+    "overall": 2.75,
+    "classAverage": "low",
+    "remark": "Might not suit everyone"
+  },
+  "arindam-ghosh": {
+    "teaching": 5,
+    "evaluation": 4.3,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 4.8,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "arindam-sadhukhan": {
+    "teaching": 5,
+    "evaluation": 5,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 5,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "arun-kumar-k": {
+    "teaching": 5,
+    "evaluation": 5,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 5,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "ashish-tripathi": {
+    "teaching": 4,
+    "evaluation": 5,
+    "behaviour": 4,
+    "internals": 4,
+    "overall": 4.25,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "ashok-kumar-baral": {
+    "teaching": 3,
+    "evaluation": 4,
+    "behaviour": 5,
+    "internals": 4,
+    "overall": 4,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "ashok-patel": {
+    "teaching": 2,
+    "evaluation": 4,
+    "behaviour": 1,
+    "internals": 3,
+    "overall": 2.5,
+    "classAverage": "medium",
+    "remark": "Might not suit everyone"
+  },
+  "atul-aman": {
+    "teaching": 2,
+    "evaluation": 5,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 4.25,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "avirup-das": {
+    "teaching": 4,
+    "evaluation": 4,
+    "behaviour": 5,
+    "internals": 3,
+    "overall": 4,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "baseera-a": {
+    "teaching": 3,
+    "evaluation": 5,
+    "behaviour": 1,
+    "internals": 4,
+    "overall": 3.25,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "benevatho-jaison-a": {
+    "teaching": 5,
+    "evaluation": 5,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 5,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "bhakti-parashar": {
+    "teaching": 4,
+    "evaluation": 4,
+    "behaviour": 5,
+    "internals": 3,
+    "overall": 4,
+    "classAverage": "low",
+    "remark": "Moderately Recommended"
+  },
+  "bhumika-choksi": {
+    "teaching": 3,
+    "evaluation": 2,
+    "behaviour": 3,
+    "internals": 4,
+    "overall": 3,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "bhupendra-panchal": {
+    "teaching": 5,
+    "evaluation": 5,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 5,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "chandan-kumar-behera": {
+    "teaching": 3,
+    "evaluation": 3,
+    "behaviour": 3,
+    "internals": 4,
+    "overall": 3.25,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "chandrama-swain": {
+    "teaching": 2.5,
+    "evaluation": 2,
+    "behaviour": 2.1,
+    "internals": 1.8,
+    "overall": 2.1,
+    "classAverage": "medium",
+    "remark": "Might not suit everyone"
+  },
+  "d-lakshmi": {
+    "teaching": 2,
+    "evaluation": 2.6,
+    "behaviour": 1.6,
+    "internals": 2.6,
+    "overall": 2.25,
+    "classAverage": "high",
+    "remark": "Might not suit everyone"
+  },
+  "daood-saleem": {
+    "teaching": 4,
+    "evaluation": 5,
+    "behaviour": 4,
+    "internals": 5,
+    "overall": 4.5,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "deep-chandra-upadhyay": {
+    "teaching": 3.4,
+    "evaluation": 2.2,
+    "behaviour": 2.6,
+    "internals": 2.8,
+    "overall": 2.75,
+    "classAverage": "medium",
+    "remark": "Might not suit everyone"
+  },
+  "dev-brat-gupta": {
+    "teaching": 4.25,
+    "evaluation": 4,
+    "behaviour": 3.5,
+    "internals": 4.25,
+    "overall": 4,
+    "classAverage": "high",
+    "remark": "Moderately Recommended"
+  },
+  "devraj-vishnu": {
+    "teaching": 4.3,
+    "evaluation": 3.6,
+    "behaviour": 4.3,
+    "internals": 4.3,
+    "overall": 4.166666666666666,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "dheresh-soni": {
+    "teaching": 5,
+    "evaluation": 2,
+    "behaviour": 4,
+    "internals": 4,
+    "overall": 3.75,
+    "classAverage": "high",
+    "remark": "Moderately Recommended"
+  },
+  "dip-mukherjee": {
+    "teaching": 4.5,
+    "evaluation": 4.5,
+    "behaviour": 5,
+    "internals": 4.75,
+    "overall": 4.6875,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "dipankar-sutradhar": {
+    "teaching": 2,
+    "evaluation": 4,
+    "behaviour": 3,
+    "internals": 4,
+    "overall": 3.25,
+    "classAverage": "high",
+    "remark": "Moderately Recommended"
+  },
+  "divya-haridas": {
+    "teaching": 4.5,
+    "evaluation": 4.83,
+    "behaviour": 4.83,
+    "internals": 4.83,
+    "overall": 4.7,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "dondu-harish-babu": {
+    "teaching": 4,
+    "evaluation": 2,
+    "behaviour": 4,
+    "internals": 3,
+    "overall": 3.25,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "e-nirmala": {
+    "teaching": 4,
+    "evaluation": 5,
+    "behaviour": 5,
+    "internals": 4,
+    "overall": 4.5,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "feeroz-babu": {
+    "teaching": 5,
+    "evaluation": 4.6,
+    "behaviour": 5,
+    "internals": 4.6,
+    "overall": 4.8,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "g-r-hemalakshmi": {
+    "teaching": 2.5,
+    "evaluation": 4.5,
+    "behaviour": 4.5,
+    "internals": 4.5,
+    "overall": 4,
+    "classAverage": "high",
+    "remark": "Moderately Recommended"
+  },
+  "g-vishnuvarthanan": {
+    "teaching": 5,
+    "evaluation": 5,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 5,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "geetanjali-giri": {
+    "teaching": 4.5,
+    "evaluation": 4.5,
+    "behaviour": 5,
+    "internals": 4,
+    "overall": 4.5,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "gunjan-ansari": {
+    "teaching": 4.6,
+    "evaluation": 4.6,
+    "behaviour": 5,
+    "internals": 3.3,
+    "overall": 4.4,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "hariharasitaraman-s": {
+    "teaching": 2,
+    "evaluation": 2,
+    "behaviour": 2,
+    "internals": 1,
+    "overall": 1.75,
+    "classAverage": "low",
+    "remark": "Might not suit everyone"
+  },
+  "harish-chandra": {
+    "teaching": 4,
+    "evaluation": 4,
+    "behaviour": 3,
+    "internals": 4,
+    "overall": 3.75,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "harshlata-vishwakarma": {
+    "teaching": 4,
+    "evaluation": 5,
+    "behaviour": 4,
+    "internals": 5,
+    "overall": 4.5,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "hemanta-kalita": {
+    "teaching": 1,
+    "evaluation": 5,
+    "behaviour": 3,
+    "internals": 4,
+    "overall": 3.25,
+    "classAverage": "high",
+    "remark": "Moderately Recommended"
+  },
+  "j-manikandan": {
+    "teaching": 3,
+    "evaluation": 3,
+    "behaviour": 3,
+    "internals": 3,
+    "overall": 3,
+    "classAverage": "low",
+    "remark": "Moderately Recommended"
+  },
+  "jagriti-gupta": {
+    "teaching": 5,
+    "evaluation": 4,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 4.75,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "jay-prakash-maurya": {
+    "teaching": 3,
+    "evaluation": 3,
+    "behaviour": 3,
+    "internals": 2,
+    "overall": 2.75,
+    "classAverage": "medium",
+    "remark": "Might not suit everyone"
+  },
+  "juhi-kesarwani": {
+    "teaching": 4.5,
+    "evaluation": 5,
+    "behaviour": 5,
+    "internals": 4,
+    "overall": 4.5,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "juhi-yasmeen": {
+    "teaching": 3.25,
+    "evaluation": 3.75,
+    "behaviour": 4.25,
+    "internals": 3.25,
+    "overall": 3.625,
+    "classAverage": "high",
+    "remark": "Moderately Recommended"
+  },
+  "jyoti-badge": {
+    "teaching": 4,
+    "evaluation": 4.5,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 4.2,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "jyoti-chauhan": {
+    "teaching": 3,
+    "evaluation": 2.5,
+    "behaviour": 3,
+    "internals": 3,
+    "overall": 2.875,
+    "classAverage": "medium",
+    "remark": "Might not suit everyone"
+  },
+  "kamlesh-chandravanshi": {
+    "teaching": 4.3,
+    "evaluation": 4,
+    "behaviour": 4.6,
+    "internals": 4.6,
+    "overall": 4.4,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "kiran-kumar-behera": {
+    "teaching": 5,
+    "evaluation": 5,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 5,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "komarasamy-g": {
+    "teaching": 4,
+    "evaluation": 3,
+    "behaviour": 4,
+    "internals": 2,
+    "overall": 3.25,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "krishna-chauhan": {
+    "teaching": 2,
+    "evaluation": 2,
+    "behaviour": 2,
+    "internals": 3,
+    "overall": 2.2,
+    "classAverage": "medium",
+    "remark": "Might not suit everyone"
+  },
+  "l-sathish-kumar": {
+    "teaching": 2,
+    "evaluation": 2.33,
+    "behaviour": 2,
+    "internals": 2.66,
+    "overall": 2.2475,
+    "classAverage": "medium",
+    "remark": "Might not suit everyone"
+  },
+  "l-velmurugan": {
+    "teaching": 4,
+    "evaluation": 4,
+    "behaviour": 4,
+    "internals": 4,
+    "overall": 4,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "lokesh-malviya": {
+    "teaching": 1,
+    "evaluation": 4,
+    "behaviour": 4,
+    "internals": 4,
+    "overall": 3.25,
+    "classAverage": "high",
+    "remark": "Moderately Recommended"
+  },
+  "m-k-jayanthi": {
+    "teaching": 3,
+    "evaluation": 2.5,
+    "behaviour": 4,
+    "internals": 3.5,
+    "overall": 3.25,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "m-r-thiyagu-priyadharsan": {
+    "teaching": 2.5,
+    "evaluation": 4.5,
+    "behaviour": 4,
+    "internals": 4.5,
+    "overall": 3.875,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "manickam-a": {
+    "teaching": 3,
+    "evaluation": 4,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 4.25,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "manoj-acharya": {
+    "teaching": 4,
+    "evaluation": 3.3,
+    "behaviour": 3.6,
+    "internals": 3.3,
+    "overall": 3.5,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "mayank-gupta": {
+    "teaching": 4,
+    "evaluation": 4,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 4.5,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "mayank-sharma": {
+    "teaching": 2.5,
+    "evaluation": 3.5,
+    "behaviour": 2.5,
+    "internals": 4,
+    "overall": 3.125,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "md-tauseef-qamar": {
+    "teaching": 4.8,
+    "evaluation": 4.8,
+    "behaviour": 4.8,
+    "internals": 4.6,
+    "overall": 4.75,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "mohd-rafi-lone": {
+    "teaching": 2,
+    "evaluation": 3,
+    "behaviour": 3,
+    "internals": 4,
+    "overall": 3,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "monica-sankat": {
+    "teaching": 3.5,
+    "evaluation": 3.5,
+    "behaviour": 4.5,
+    "internals": 4,
+    "overall": 3.8,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "mostaid-ahmed": {
+    "teaching": 4,
+    "evaluation": 4,
+    "behaviour": 5,
+    "internals": 4,
+    "overall": 4.25,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "muneeswaran": {
+    "teaching": 2,
+    "evaluation": 2,
+    "behaviour": 1,
+    "internals": 2,
+    "overall": 1.75,
+    "classAverage": "low",
+    "remark": "Might not suit everyone"
+  },
+  "murugeswari-k": {
+    "teaching": 3,
+    "evaluation": 4,
+    "behaviour": 4,
+    "internals": 4,
+    "overall": 3.75,
+    "classAverage": "high",
+    "remark": "Moderately Recommended"
+  },
+  "navneet-kumar-verma": {
+    "teaching": 2,
+    "evaluation": 1,
+    "behaviour": 4,
+    "internals": 2,
+    "overall": 2.25,
+    "classAverage": "low",
+    "remark": "Might not suit everyone"
+  },
+  "neha-choubey": {
+    "teaching": 4.3,
+    "evaluation": 4,
+    "behaviour": 4,
+    "internals": 2.6,
+    "overall": 3.7,
+    "classAverage": "low",
+    "remark": "Moderately Recommended"
+  },
+  "nella-anveshkumar": {
+    "teaching": 4,
+    "evaluation": 4,
+    "behaviour": 4,
+    "internals": 3,
+    "overall": 3.75,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "nilam-venkatakoteswararao": {
+    "teaching": 1.6,
+    "evaluation": 1.3,
+    "behaviour": 1,
+    "internals": 1.3,
+    "overall": 1.3,
+    "classAverage": "low",
+    "remark": "Might not suit everyone"
+  },
+  "nilamadhab-mishra": {
+    "teaching": 3,
+    "evaluation": 2,
+    "behaviour": 3,
+    "internals": 2,
+    "overall": 2.5,
+    "classAverage": "low",
+    "remark": "Might not suit everyone"
+  },
+  "om-prakash-pahari": {
+    "teaching": 1,
+    "evaluation": 2,
+    "behaviour": 3,
+    "internals": 5,
+    "overall": 2.75,
+    "classAverage": "low",
+    "remark": "Might not suit everyone"
+  },
+  "p-vayunandanakishore": {
+    "teaching": 2.5,
+    "evaluation": 2.5,
+    "behaviour": 3,
+    "internals": 3,
+    "overall": 2.75,
+    "classAverage": "medium",
+    "remark": "Might not suit everyone"
+  },
+  "palas-mandal": {
+    "teaching": 5,
+    "evaluation": 4,
+    "behaviour": 5,
+    "internals": 3,
+    "overall": 4.25,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "pallabi-sarkar": {
+    "teaching": 5,
+    "evaluation": 5,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 5,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "paras-jain": {
+    "teaching": 3,
+    "evaluation": 5,
+    "behaviour": 4,
+    "internals": 5,
+    "overall": 4.25,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "pavithra-r": {
+    "teaching": 1.5,
+    "evaluation": 3,
+    "behaviour": 4.5,
+    "internals": 4.5,
+    "overall": 3.375,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "pijush-kanti-mondal": {
+    "teaching": 2.5,
+    "evaluation": 4.5,
+    "behaviour": 4.5,
+    "internals": 5,
+    "overall": 4.125,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "poonkuntran": {
+    "teaching": 4,
+    "evaluation": 5,
+    "behaviour": 1,
+    "internals": 5,
+    "overall": 3.75,
+    "classAverage": "high",
+    "remark": "Moderately Recommended"
+  },
+  "pradeep-kumar-kashyap": {
+    "teaching": 4,
+    "evaluation": 2,
+    "behaviour": 3,
+    "internals": 2,
+    "overall": 2.7,
+    "classAverage": null,
+    "remark": "Might not suit everyone"
+  },
+  "pradeep-kumar-mishra": {
+    "teaching": 3,
+    "evaluation": 3.6,
+    "behaviour": 3,
+    "internals": 4.6,
+    "overall": 3.5,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "prasad-begde": {
+    "teaching": 5,
+    "evaluation": 4,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 4.75,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "prasad-enagandula": {
+    "teaching": 3.25,
+    "evaluation": 2.25,
+    "behaviour": 2.5,
+    "internals": 3.25,
+    "overall": 2.8125,
+    "classAverage": "low",
+    "remark": "Might not suit everyone"
+  },
+  "praveen-lalwani": {
+    "teaching": 1,
+    "evaluation": 2,
+    "behaviour": 4,
+    "internals": 3,
+    "overall": 2.5,
+    "classAverage": "high",
+    "remark": "Might not suit everyone"
+  },
+  "preetam-suman": {
+    "teaching": 4,
+    "evaluation": 3,
+    "behaviour": 2,
+    "internals": 5,
+    "overall": 3.5,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "priscilla-dinkar-moyya": {
+    "teaching": 4,
+    "evaluation": 4.666666666666667,
+    "behaviour": 4.333333333333333,
+    "internals": 4.333333333333333,
+    "overall": 4.3,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "priyanka-roy": {
+    "teaching": 4.5,
+    "evaluation": 4.5,
+    "behaviour": 5,
+    "internals": 4,
+    "overall": 4.5,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "pushpdant-jain": {
+    "teaching": 5,
+    "evaluation": 4,
+    "behaviour": 4.5,
+    "internals": 4,
+    "overall": 4.375,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "rabia-musheer": {
+    "teaching": 3.2,
+    "evaluation": 3.2,
+    "behaviour": 3.2,
+    "internals": 4,
+    "overall": 3.4,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "raghavendra-mishra": {
+    "teaching": 5,
+    "evaluation": 5,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 5,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "rajeev-saxena": {
+    "teaching": 5,
+    "evaluation": 3.65,
+    "behaviour": 4.6,
+    "internals": 3.6,
+    "overall": 4.25,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "rajit-nair": {
+    "teaching": 5,
+    "evaluation": 5,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 5,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "rajneesh-kumar-patel": {
+    "teaching": 3,
+    "evaluation": 4.5,
+    "behaviour": 5,
+    "internals": 4,
+    "overall": 4.125,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "ram-kumar": {
+    "teaching": 5,
+    "evaluation": 4,
+    "behaviour": 5,
+    "internals": 3,
+    "overall": 4.25,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "ramraj-dangi": {
+    "teaching": 4,
+    "evaluation": 3,
+    "behaviour": 4,
+    "internals": 4,
+    "overall": 3.75,
+    "classAverage": "high",
+    "remark": "Moderately Recommended"
+  },
+  "ranjitha-kumar": {
+    "teaching": 4,
+    "evaluation": 3,
+    "behaviour": 3.6666666666666665,
+    "internals": 3.6666666666666665,
+    "overall": 3.583333333333333,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "reena-jain": {
+    "teaching": 2.5,
+    "evaluation": 2.5,
+    "behaviour": 1,
+    "internals": 1.5,
+    "overall": 1.875,
+    "classAverage": "medium",
+    "remark": "Might not suit everyone"
+  },
+  "ribu-mathew": {
+    "teaching": 3,
+    "evaluation": 4,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 4.25,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "rizwan-ur-rahman": {
+    "teaching": 4.4,
+    "evaluation": 4.2,
+    "behaviour": 3.6,
+    "internals": 4.6,
+    "overall": 4.2,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "rudra-kalyan-nayak": {
+    "teaching": 4.25,
+    "evaluation": 4.25,
+    "behaviour": 3.75,
+    "internals": 4,
+    "overall": 4.0625,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "rupesh-kumari": {
+    "teaching": 4,
+    "evaluation": 5,
+    "behaviour": 2,
+    "internals": 5,
+    "overall": 4,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "sanat-jain": {
+    "teaching": 3,
+    "evaluation": 3,
+    "behaviour": 2,
+    "internals": 5,
+    "overall": 3.25,
+    "classAverage": "low",
+    "remark": "Moderately Recommended"
+  },
+  "santosh-kumar-bhal": {
+    "teaching": 5,
+    "evaluation": 4,
+    "behaviour": 4,
+    "internals": 4,
+    "overall": 4.25,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "sasmita-padhy": {
+    "teaching": 5,
+    "evaluation": 5,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 5,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "satyam-ravi": {
+    "teaching": 3,
+    "evaluation": 4,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 4.25,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "saurabh-bhargava": {
+    "teaching": 4,
+    "evaluation": 2,
+    "behaviour": 3,
+    "internals": 3.5,
+    "overall": 3.1,
+    "classAverage": "low",
+    "remark": "Might not suit everyone"
+  },
+  "saurabh-kumar-maurya": {
+    "teaching": 4,
+    "evaluation": 4,
+    "behaviour": 4,
+    "internals": 3,
+    "overall": 3.75,
+    "classAverage": "high",
+    "remark": "Moderately Recommended"
+  },
+  "saurabh-mishra": {
+    "teaching": 4,
+    "evaluation": 4,
+    "behaviour": 5,
+    "internals": 4,
+    "overall": 4.25,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "saurav-prasad": {
+    "teaching": 4.333333333333333,
+    "evaluation": 5,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 4.833333333333333,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "shafiul-alom-ahmed": {
+    "teaching": 4.6,
+    "evaluation": 4.3,
+    "behaviour": 3.6,
+    "internals": 4,
+    "overall": 4.16,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "shahana-gajala-qureshi": {
+    "teaching": 5,
+    "evaluation": 4.5,
+    "behaviour": 4.5,
+    "internals": 3.5,
+    "overall": 4.375,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "sharad-chandra-tripathi": {
+    "teaching": 2,
+    "evaluation": 1,
+    "behaviour": 1,
+    "internals": 2,
+    "overall": 1.5,
+    "classAverage": "low",
+    "remark": "Might not suit everyone"
+  },
+  "sharmila-joseph": {
+    "teaching": 3,
+    "evaluation": 1,
+    "behaviour": 2,
+    "internals": 3,
+    "overall": 2.25,
+    "classAverage": "medium",
+    "remark": "Might not suit everyone"
+  },
+  "sheerin-kayenat": {
+    "teaching": 4,
+    "evaluation": 3,
+    "behaviour": 4,
+    "internals": 4,
+    "overall": 3.75,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "shweta-mukherjee": {
+    "teaching": 4,
+    "evaluation": 4,
+    "behaviour": 4,
+    "internals": 4,
+    "overall": 4,
+    "classAverage": "high",
+    "remark": "Moderately Recommended"
+  },
+  "shweta-saxena": {
+    "teaching": 3,
+    "evaluation": 4.5,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 4.375,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "siddharth-singh-chouhan": {
+    "teaching": 2.75,
+    "evaluation": 3,
+    "behaviour": 4.25,
+    "internals": 3.5,
+    "overall": 3.375,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "sivabalan-kr": {
+    "teaching": 1,
+    "evaluation": 1,
+    "behaviour": 4,
+    "internals": 4,
+    "overall": 2.5,
+    "classAverage": "low",
+    "remark": "Might not suit everyone"
+  },
+  "sonjoy-pan": {
+    "teaching": 4,
+    "evaluation": 4.5,
+    "behaviour": 5,
+    "internals": 3.5,
+    "overall": 4.25,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "soumya-sankar-ghosh": {
+    "teaching": 4,
+    "evaluation": 5,
+    "behaviour": 4,
+    "internals": 5,
+    "overall": 4.5,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "suchismita-patra": {
+    "teaching": 1,
+    "evaluation": 1,
+    "behaviour": 1,
+    "internals": 1,
+    "overall": 1,
+    "classAverage": "low",
+    "remark": "Might not suit everyone"
+  },
+  "sumit-mittal": {
+    "teaching": 5,
+    "evaluation": 4,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 4.75,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "suneet-joshi": {
+    "teaching": 3,
+    "evaluation": 3,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 4,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "v-sivasankaran": {
+    "teaching": 2,
+    "evaluation": 3,
+    "behaviour": 1,
+    "internals": 4,
+    "overall": 1,
+    "classAverage": "medium",
+    "remark": "Might not suit everyone"
+  },
+  "vijay-birchha": {
+    "teaching": 2,
+    "evaluation": 1,
+    "behaviour": 1,
+    "internals": 1,
+    "overall": 1.25,
+    "classAverage": "low",
+    "remark": "Might not suit everyone"
+  },
+  "vijay-kumar-trivedi": {
+    "teaching": 5,
+    "evaluation": 4,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 4.75,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  },
+  "vijendra-singh-bramhe": {
+    "teaching": 4,
+    "evaluation": 2,
+    "behaviour": 3,
+    "internals": 3,
+    "overall": 3,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "vinod-bhatt": {
+    "teaching": 3.5,
+    "evaluation": 4,
+    "behaviour": 3.25,
+    "internals": 3.75,
+    "overall": 3.625,
+    "classAverage": "high",
+    "remark": "Moderately Recommended"
+  },
+  "vinod-kumar-jatav": {
+    "teaching": 4,
+    "evaluation": 3.6,
+    "behaviour": 4,
+    "internals": 4.3,
+    "overall": 4,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "vipin-kumar-mishra": {
+    "teaching": 5,
+    "evaluation": 5,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 5,
+    "classAverage": "high",
+    "remark": "Highly Recommended"
+  },
+  "virendra-singh-kushwaha": {
+    "teaching": 2.33,
+    "evaluation": 3.33,
+    "behaviour": 4,
+    "internals": 4,
+    "overall": 3.415,
+    "classAverage": "high",
+    "remark": "Moderately Recommended"
+  },
+  "vivek-parashar": {
+    "teaching": 2,
+    "evaluation": 1,
+    "behaviour": 5,
+    "internals": 5,
+    "overall": 3.25,
+    "classAverage": "medium",
+    "remark": "Moderately Recommended"
+  },
+  "yogesh-shukla": {
+    "teaching": 5,
+    "evaluation": 4,
+    "behaviour": 5,
+    "internals": 4,
+    "overall": 4.5,
+    "classAverage": "medium",
+    "remark": "Highly Recommended"
+  }
+}
