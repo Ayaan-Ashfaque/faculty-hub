@@ -81,6 +81,8 @@ A website for VIT Bhopal students: faculty ratings, anonymous remarks, faculty b
 
 ## Waiting on Ayaan
 
+Google Search Console set up on 2026-11-09 (Ayaan's Google account, URL-prefix property, verified by the meta tag in `src/app/layout.tsx`). `/sitemap.xml` submitted: Success, 337 pages. Home page already indexed.
+
 Nothing right now. Decisions made on 2026-11-07:
 - Remarks have no word filter, by Ayaan's choice. Names, departments and designations stay filtered. `supabase/allow-remark-language.sql` must be pasted into the SQL Editor for this to apply. Report-and-hide stays on.
 - Phone numbers need `@vitbhopal.ac.in` sign-in. Emails are public.
