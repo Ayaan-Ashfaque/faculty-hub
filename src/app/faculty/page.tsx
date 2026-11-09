@@ -14,7 +14,10 @@ import { DEFAULT_PAGE_SIZE, getDepartments, listFaculty } from "@/lib/data";
 import { formatCount } from "@/lib/format";
 import type { FacultyListParams } from "@/lib/types";
 
-export const metadata: Metadata = { title: "All faculty" };
+export const metadata: Metadata = {
+  title: "All Faculty Ratings",
+  description: "Search and compare anonymous student ratings for every VIT Bhopal faculty member.",
+};
 
 function parseSort(value: string) {
   return SORT_OPTIONS.find((option) => option.value === value)?.value;

@@ -7,7 +7,10 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
-  title: { default: SITE.name, template: `%s | ${SITE.name}` },
+  title: {
+    default: "Faculty-hub: VIT Bhopal Faculty Ratings, Slot Matrix and FFCS Maker",
+    template: `%s | ${SITE.name} VIT Bhopal`,
+  },
   description: SITE.description,
   // Proves to Google Search Console that this site is ours.
   verification: { google: "AroziX88QPoNeteR8bDEttmRlVZHS1FohbEIQe5EwNU" },

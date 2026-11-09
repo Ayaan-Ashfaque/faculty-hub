@@ -29,7 +29,11 @@ const COLUMNS = "grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_340px]";
 export async function generateMetadata({ params }: ProfileProps): Promise<Metadata> {
   const { slug } = await params;
   const faculty = await getFacultyProfile(slug);
-  return { title: faculty?.name ?? "Faculty not found" };
+  if (!faculty) return { title: "Faculty not found" };
+  return {
+    title: `${faculty.name}: Student Ratings and Reviews`,
+    description: `${faculty.name}, ${faculty.department} at VIT Bhopal. Anonymous student ratings for teaching, evaluation, behaviour and internals.`,
+  };
 }
 
 function FiveStars({ className }: { className: string }) {
