@@ -9,6 +9,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
   title: { default: SITE.name, template: `%s | ${SITE.name}` },
   description: SITE.description,
+  // Proves to Google Search Console that this site is ours.
+  verification: { google: "AroziX88QPoNeteR8bDEttmRlVZHS1FohbEIQe5EwNU" },
 };
 
 export const viewport: Viewport = {
