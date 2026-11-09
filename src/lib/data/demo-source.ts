@@ -56,6 +56,10 @@ export const demoSource: DataSource = {
     return [...new Set(DEMO_FACULTY.map((faculty) => faculty.department))].sort();
   },
 
+  async listFacultySlugs() {
+    return DEMO_FACULTY.map((faculty) => ({ slug: faculty.slug, updatedAt: faculty.createdAt }));
+  },
+
   async getSiteStats(): Promise<SiteStats> {
     return {
       totalRatings: DEMO_FACULTY.reduce((sum, faculty) => sum + faculty.ratingCount, 0),

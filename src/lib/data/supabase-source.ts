@@ -179,6 +179,12 @@ export const supabaseSource: DataSource = {
     return ((data ?? []) as { department: string }[]).map((row) => row.department);
   },
 
+  async listFacultySlugs() {
+    const { data, error } = await createPublicClient().from("faculty").select("slug,updated_at").limit(5000);
+    if (error) throw new Error(`listFacultySlugs failed: ${error.message}`);
+    return ((data ?? []) as { slug: string; updated_at: string }[]).map((row) => ({ slug: row.slug, updatedAt: row.updated_at }));
+  },
+
   async getSiteStats(): Promise<SiteStats> {
     const { data, error } = await createPublicClient().rpc("site_stats");
     if (error) throw new Error(`getSiteStats failed: ${error.message}`);

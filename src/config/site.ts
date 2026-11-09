@@ -4,6 +4,8 @@
  */
 export const SITE = {
   name: "Faculty-hub",
+  /** The live address. Used for the sitemap that search engines read. */
+  url: "https://facultyhub-vitb.vercel.app",
   description:
     "Anonymous faculty ratings, slot matrix and an FFCS practice maker for VIT Bhopal students.",
   /** Only accounts on this exact domain may add a faculty or a rating. */

@@ -65,6 +65,13 @@ export async function getSiteStats() {
   return source.getSiteStats();
 }
 
+export async function listFacultySlugs() {
+  "use cache";
+  cacheLife("hours");
+  cacheTag(DATA_TAG);
+  return source.listFacultySlugs();
+}
+
 export async function getRemarks(facultyId: string, page = 1, pageSize = 20) {
   "use cache";
   cacheLife("minutes");

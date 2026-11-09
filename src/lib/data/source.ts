@@ -25,6 +25,8 @@ export interface DataSource {
   suggestFaculty(query: string, limit: number): Promise<FacultySummary[]>;
   getDepartments(): Promise<string[]>;
   getSiteStats(): Promise<SiteStats>;
+  /** Every visible faculty, for the sitemap. */
+  listFacultySlugs(): Promise<{ slug: string; updatedAt: string }[]>;
   getRemarks(facultyId: string, page: number, pageSize: number): Promise<PageOf<Remark>>;
   listDirectory(query: string, page: number, pageSize: number): Promise<PageOf<DirectoryEntry>>;
 }
